@@ -1,8 +1,182 @@
 {
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "OpenAI와 Anthropic, 인터넷 암호화 취약점 발견 발표 및 해명",
+        "summary": "OpenAI와 Anthropic이 인터넷 보안의 기초가 되는 암호화 기술에서 취약점을 각각 발견했다고 발표하여 테크 업계와 연방 기관에 경보를 울렸습니다. 양사는 이번 취약점이 즉각적인 위협은 아니라고 해명했으나, AI 기술이 암호화 해독 및 보안 생태계에 미칠 파장에 대한 논란과 우려가 지속되고 있습니다.",
+        "category": "security",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          },
+          {
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "엔비디아 젠슨 황 CEO, 상원 청문회 증언 논란 및 리더십 위기",
+        "summary": "엔비디아의 젠슨 황 CEO가 의회 비공개 청문회에서 주요 질문에 수백 번 기억이 나지 않는다고 답변하여 논란을 빚었습니다. 이에 따라 젠슨 황의 리더십 및 엔비디아의 칩 밀수·회계 처리 의혹에 대한 조사가 확대되며 내부 경영진 톤 문제까지 제기되었습니다.",
+        "category": "technology",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+            "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+          },
+          {
+            "title": "Jensen Huang does not recall",
+            "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+          },
+          {
+            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "AI 모델의 자가 개선 능력 한계와 기술 발전의 현주소",
+        "summary": "Anthropic 등 주요 인공지능 연구소들이 AI가 스스로 새로운 AI를 만드는 시대의 도래를 언급했으나, 최신 벤치마크 평가에서는 현존 AI 모델들이 인프라 개선을 스스로 이루기엔 아직 한계가 있다는 결과가 나왔습니다. AI의 자율적 성장 속도와 제어 가능성에 대한 논의가 가속화되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "AI Weekly Issue #545: Eric Schmidt on AI that improves AI: \"I can't keep up with it\"",
+            "url": "https://aiweekly.co/issues/eric-schmidt-on-ai-that-improves-ai-i-cant-keep-up-with-it"
+          },
+          {
+            "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+            "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "양자 암호화 대응 (Post-Quantum HTTPS)",
+        "description": "구글 크롬과 주요 IT 기업들이 AI 및 양자 컴퓨팅의 암호화 해독 위협에 대응하여 기존 인증서 신뢰를 중단하고 양자 방어형 암호화 표준 도입을 가속화하고 있습니다.",
+        "category": "security"
+      },
+      {
+        "keyword": "신약 개발의 AI 주도 (AI in Drug Discovery)",
+        "description": "제약 및 바이오 산업 내부에서 인공지능이 분자 설계와 실험 파이프라인을 근본적으로 혁신하며 생명과학 시장을 주도하고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "소형 디바이스용 LLM 온디바이스화",
+        "description": "RP2350 마이크로컨트롤러 등 저전력 엣지 디바이스 및 웨어러블 링(Pebble Index 01)에서 직접 경량화된 LLM과 AI 에이전트를 가동하는 기술이 범용화되고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 24,
+      "technology": 15,
+      "economy": 2,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 4,
+      "startup": 4
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "AI 발전과 암호체계 무력화 우려, 글로벌 금융 및 가상화폐 시장 타격",
+        "summary": "AI와 양자컴퓨팅 기술의 급속한 발전으로 기존 인터넷 보안 및 가상화폐 암호체계의 해독 및 취약성 위험이 대두되고 있습니다. 이에 따라 비트코인 등 가상자산 가격이 급락하고 세계 금융권의 보안 투자 부담이 가중되는 등 시장 불안이 확대되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
+            "url": "http://www.hankyung.com"
+          },
+          {
+            "title": "비트코인 한달새 반토막…4만弗도 위태",
+            "url": "https://www.mk.co.kr/news/world/12227312"
+          },
+          {
+            "title": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448218"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "미국의 통상 및 관세 압박 가화에 따른 K-반도체 기업의 대미 투자 고충",
+        "summary": "미국 정부가 관세 인상 위협을 지렛대 삼아 삼성전자, SK하이닉스 등 한국 반도체 기업들에 대미 투자를 강력히 요구하고 있습니다. 기업들은 첨단 D램 기술 유출 위험과 자금 조달 부담 등 복잡한 계산 속에 미국 현지 팹 건설 및 투자 확대를 고민하고 있습니다.",
+        "category": "economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "美 또 '관세협박'…난감한 K반도체",
+            "url": "https://www.mk.co.kr/news/business/12227309"
+          },
+          {
+            "title": "'TSMC 美착공' 치켜세운 트럼프 … 韓·日엔 노골적 투자 압박",
+            "url": "https://www.mk.co.kr/news/world/12227303"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "산업 및 기업 현장의 AI 에이전트·AX(AI 전환) 도입 확산",
+        "summary": "중소기업 AI 전환 지원 사업과 엔터프라이즈 AI 에이전트 전시 등 국내 산업 전반에서 인공지능 기반의 공정 및 서비스 혁신 노력이 이어지고 있습니다. 이커머스 맞춤 큐레이션, 데이터센터 냉각 솔루션 등 다양한 분야로 AI 인프라 확장이 진행 중입니다.",
+        "category": "technology",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "中企 AI 전환에 최대 18억 지원…삼성·LG·메가존 협력",
+            "url": "https://news.google.com"
+          },
+          {
+            "title": "[AIx소프트웨이브 2026] '모두의 AI' 등 AI 에이전트 첫 선",
+            "url": "https://www.etnews.com/20261206000555"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 보안 및 암호화 위협",
+        "description": "고도화된 AI 알고리즘이 기존 암호체계를 위협함에 따라 가상자산 변동성이 커지고 보안 인프라 재편의 필요성이 증대되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "AX (AI 전환)",
+        "description": "제조, 유통, 금융 등 다양한 산업 분야에서 AI 기술을 접목하여 서비스 및 생산성을 혁신하려는 노력이 본격화되고 있습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "대미 통상 압박",
+        "description": "관세 인상을 무기로 국내 주요 제조업 및 반도체 기업에 현지 투자 강요가 강화되는 등 통상 불확실성이 증가하고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 17,
+      "technology": 15,
+      "economy": 18,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 0,
+      "startup": 0
+    }
+  },
   "date": "2026-12-06",
-  "analysis_ok": false,
+  "analysis_ok": true,
   "fallback_used": {
-    "en": true,
-    "ko": true
+    "en": false,
+    "ko": false
   }
 }
