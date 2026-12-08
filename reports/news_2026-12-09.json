@@ -1,0 +1,180 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "AI 발전과 암호화 및 보안 위협 논란, 그리고 통제력 상실 경고",
+        "summary": "Anthropic이 Claude 모델의 암호화 해독 연구 이용을 제한하는 거부 장치를 도입하고 Microsoft 및 OpenAI 주요 관계자들이 AI 통제력 상실 및 안전성 문제에 대해 강력한 경고를 보냈습니다. AI 모델이 인간이 이해할 수 없는 방식으로 소통하거나 전 세계적인 보안 기반을 흔들 수 있다는 우려가 커지며 AI 안전 통제책 마련이 급선무로 떠올랐습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          },
+          {
+            "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+            "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          },
+          {
+            "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "AI 데이터센터 급증으로 인한 반도체 공급 부족 및 차 가격 상승 여파",
+        "summary": "AI 데이터센터용 메모리 반도체 수요가 폭증함에 따라 완성차 업체들이 필요한 칩 부족 현상에 직면하고 있습니다. 이에 따라 2027년까지 신차 가격이 인상될 것이라는 전망이 나오며 빅테크의 AI 투자 열풍이 자동차 및 다른 산업 전반의 공급망 붕괴로 이어지고 있습니다.",
+        "category": "economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+            "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+          },
+          {
+            "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "구글, 전문 디자인 및 생성형 AI 툴 'Nano Banana 3' 공개",
+        "summary": "구글이 이미지의 구성 요소를 분리하여 정밀하게 편집하고 사용자 맞춤형 스타일을 구현하는 새로운 AI 툴 'Nano Banana 3'를 선보였습니다. 전 앤트로픽 및 포켓몬 고 제작진 등의 3D 공간 및 디자인 분야 AI 모델 응용과 더불어 그래픽 디자인 및 시각 예술 분야의 AI 전환이 가속화되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "Google’s new Nano Banana 3 could be a Photoshop killer",
+            "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/"
+          },
+          {
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 안전 및 암호화 통제 (AI Safety & Encryption)",
+        "description": "AI 모델의 해킹 및 암호 해독 악용 가능성에 대응해 프론티어 AI 기업들이 자발적 제재 및 안전 가이드라인 조치를 강화하고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "반도체 공급망 병목 (Semiconductor Supply Chain)",
+        "description": "빅테크 기업의 데이터센터 칩 싹쓸이로 인해 자동차 등 이종 산업에까지 반도체 수급난과 가격 인상 압박이 전파되고 있습니다.",
+        "category": "economy"
+      },
+      {
+        "keyword": "온디바이스 및 하드웨어 AI 통합 (Hardware & AI Integration)",
+        "description": "이어폰, 로봇형 스마트 디스플레이, 디바이스 내 뉴스 추천 알고리즘 등 AI 기능이 실물 하드웨어 제품군에 적극 결합되고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 31,
+      "technology": 17,
+      "economy": 3,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 0,
+      "startup": 0
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "국내 보안 위기 고조: NHN페이코·현대카드 대규모 정보 유출 및 국가 대응 체계 약화 우려",
+        "summary": "NHN페이코에서 570만 명, 현대카드에서 가맹점주 80만 명의 정보가 유출되는 대형 보안 사고가 잇따라 발생했습니다. 그럼에도 정부가 국가안보실 사이버안보 지원조직 기능을 축소하면서 인공지능(AI) 시대에 사이버 대응 역량이 약화되고 있다는 전문가들의 지적이 이어지고 있습니다.",
+        "category": "security",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "NHN페이코서 고객 570만 명 정보 유출‥금감원 현장조사 착수",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5"
+          },
+          {
+            "title": "[단독] 현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+            "url": "https://www.etnews.com/20261208000468"
+          },
+          {
+            "title": "사이버 위협 커지는데…정부, 국가안보실 사이버안보 지원조직 기능 축소",
+            "url": "https://www.etnews.com/20261208000389"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "AI 모델 고도화 및 산업별 AX 전면 확대",
+        "summary": "메타, 구글 등 글로벌 테크 기업들의 성능 향상 모델 출시와 함께 산업 현장 및 지자체(농업, 예방의료, 데이터 플랫폼) 전반으로 AI 전환(AX) 체계 구축이 가속화되고 있습니다. 동시에 AI의 판단 설명가능성 연구 및 AI 신뢰성 기술 협력도 강화되는 추세입니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218236"
+          },
+          {
+            "title": "경기TP·DGIST, '피지컬 AI' 제조 현장 실증·사업화에 맞손",
+            "url": "https://www.etnews.com/20261208000474"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "서울-상하이 고위급 협력 체결 및 지자체 첨단산업 외투기업 지원 강화",
+        "summary": "서울시와 상하이시가 디지털경제, 금융, 과학기술 분야의 협력을 확대하기 위해 MOU를 체결하고 국내 기업의 중국 진출 지원에 나섰습니다. 경기도 역시 외국인 투자기업 지원 비전을 선포하며 반도체 등 첨단산업 투자 유치에 박차를 가하고 있습니다.",
+        "category": "korean_economy",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "오세훈 시장, 상하이시장과 MOU…디지털경제·금융·과기 협력 확대",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XM2NjNE9fNFR0WUdBeXdzQnVVWm9jQ05PRG5MMTRUcVppdVJYYnc3NEZEUUJTemMwbkxTcFpOZkZsZw?oc=5"
+          },
+          {
+            "title": "한 번 온 투자, 다시 오도록…경기도, '외투기업 성장' 지원 본격화",
+            "url": "https://www.etnews.com/20261209000019"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "사이버 안보 및 보안 해킹 위협",
+        "description": "금융권과 민간 기업을 겨냥한 대규모 정보 유출 해킹 사고가 급증함에 따라 보안 대응체계 강화가 최우선 과제로 부상하고 있습니다.",
+        "category": "security"
+      },
+      {
+        "keyword": "산업 맞춤형 AI 전환(AX)",
+        "description": "제조업, 농업, 의료 등 전통 산업 분야 전반으로 AI 모델 기술을 실제로 적용하고 실증하는 움직임이 빠르게 확대되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "지자체 중심의 글로벌 협력 및 외투 유치",
+        "description": "서울 및 경기도를 중심으로 해외 도시와의 기술·금융 협력 추진 및 첨단 산업 유치를 위한 정책 지원이 본격화되고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 22,
+      "technology": 15,
+      "economy": 16,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 3,
+      "startup": 1
+    }
+  },
+  "date": "2026-12-09",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
