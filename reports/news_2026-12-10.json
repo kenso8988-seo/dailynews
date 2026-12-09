@@ -1,0 +1,168 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "OpenAI 수석 과학자, AI 급성장에 따른 '정지 시점' 마련 촉구",
+        "summary": "OpenAI의 수석 과학자 야쿠프 파초키(Jakub Pachocki)가 AI 모델의 급격한 발전과 위험성에 대해 강한 우려를 표명하며 개발 제어 시점(stopping point)의 필요성을 강조했습니다. AI가 스스로 성능을 개선하는 단계에 도달함에 따라 안전 관리 및 거버넌스 체계 개편의 중요성이 더욱 커지고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "엔비디아 밀수 의혹 및 젠슨 황 CEO 리더십·재정 리스크 논란",
+        "summary": "엔비디아 칩의 중국 밀반출 사건과 관련해 미국 당국의 수사가 이어지는 가운데, 엔비디아가 재정적 타격 및 정부 조사 위험을 주주들에게 경고했습니다. 한편 젠슨 황 CEO의 연봉이 1달러로 축소되고 백악관과의 복잡한 관계가 조명되는 등 기업 내부의 정치·사법적 리스크가 증대되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+            "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+          },
+          {
+            "title": "Nvidia Has Reduced CEO Jensen Huang’s Salary to $1",
+            "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "포켓몬 고 제작사 나이언틱, 실세계 반영 3D AI 모델 'Vega' 공개",
+        "summary": "포켓몬 고의 개발사인 나이언틱 스페이셜(Niantic Spatial)이 센서 데이터와 사진을 기반으로 현실 세계를 정밀한 3D 지도 데이터로 변환하는 AI 모델 'Vega'를 출시했습니다. 이는 공간 지능 및 로보틱스, AR 분야의 핵심 기술로 자리 잡을 것으로 전망됩니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "자가 개선 AI (Self-Improving AI)",
+        "description": "AI가 스스로 시스템 성능을 개선하고 코드 및 모델을 지속 발전시키는 단계로 들어서면서 안전성과 통제 가능성에 대한 경각심이 고조되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "AI 에이전트 및 소모 토큰 급증",
+        "description": "자율형 AI 에이전트의 활용이 확산됨에 따라 인간 사용자 대비 20배 이상의 토큰 사용량이 발생하며 인프라 지출과 전력·수자원 소모가 급증하고 있습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "AI 하드웨어 밀수 및 국가 안보",
+        "description": "첨단 반도체 규제가 강화되는 가운데 AI 칩 유출을 둘러싼 대외적 사법 수사와 규제 정책이 글로벌 빅테크 기업의 새로운 리스크로 부상했습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 28,
+      "technology": 20,
+      "economy": 3,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 1,
+      "startup": 2
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "글로벌 빅테크의 AI 에이전트 시장 주도권 경쟁 및 보안 위협 심화",
+        "summary": "구글이 오픈AI, 앤트로픽 모델과 MS 365까지 지원하는 기업용 '제미나이 에이전트'를 정식 출시하며 에이전트 생태계 확장에 나섰습니다. 동시에 AI 사용량의 약 80%를 에이전트가 차지하면서 발생할 수 있는 보안 취약점과 해킹 위협에 대응하기 위해 글로벌 기업과 정부 차원의 대비가 본격화되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218273"
+          },
+          {
+            "title": "트럼프, 금융·에너지 기업 CEO 소집…AI 해킹 대응 논의",
+            "url": "https://www.etnews.com/20261210000030"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "미국 연준(Fed) 기준금리 인상에 따른 한미 금리차 확대 및 국내 경제 영향",
+        "summary": "미국 연방준비제도가 기준금리를 25bp 추가 인상하면서 한미 간 금리 격차가 다시 1%p로 벌어졌습니다. 매파적 연준 스탠스에도 불구하고 불확실성 해소 측면에서 증시 회복 기대감이 존재하는 가운데 한국은행의 향후 금리 정책 방향에 관심이 쏠리고 있습니다.",
+        "category": "economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "미국 금리 또 올려…한미 금리차 1%p, 한은도 내년 추가 인상하나",
+            "url": "https://www.mk.co.kr/news/economy/12230569"
+          },
+          {
+            "title": "\"매파적 FOMC에도 불확실성 완화…반도체 중심 코스피 회복 기대\"",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448860"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "국내 기업을 겨냥한 사이버 해킹 피해 확산 및 국가적 보안 강화 대책",
+        "summary": "LG에너지솔루션, LG CNS, 고영테크놀로지 등 국내 주요 기업들이 연달아 사이버 공격 및 랜섬웨어, 기술자료 유출 위협에 노출되고 있습니다. 정부와 관련 기관은 사이버 보안 총괄 책임자 신설 및 암호 체계 전환 등 보안 강화책을 추진하고 있습니다.",
+        "category": "security",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "LG에너지솔루션, 글로벌 공장 14곳 재가동…경찰 정식 수사 착수",
+            "url": "https://www.etnews.com/20261209000149"
+          },
+          {
+            "title": "고영테크놀로지 기술자료 유출됐나... 해커, 협상 안 하자 데이터 공개",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ic0U2OGxYeWo4LUFIajlyVEhnbUNYZ0RmTnlveWdyN1RVYW9zT3dIQ1pvYkw5QV9YUFN4Z2JPYmo1ZHJiUG9laGJBU1RjQVE2cTlyYnJycEJzTk5RREtIeTdPaUhUT2VPVkNN?oc=5"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트",
+        "description": "기업용 업무 자동화와 자율 수행을 지원하는 AI 에이전트 도입이 활발해지며 전체 AI 토큰 소비의 대다수를 차지하고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "사이버 보안 위협",
+        "description": "기업 대상 해킹, 기술 유출, AI 관련 취약점이 급증함에 따라 국가 차원의 보안 체계 재설계 및 기업의 보안 투자가 확대되고 있습니다.",
+        "category": "security"
+      },
+      {
+        "keyword": "한미 금리차",
+        "description": "미 연준의 지속적인 금리 인상 조치로 인해 한국과 미국의 금리 격차가 커지며 국내 금융시장 및 금리 정책에 영향이 가중되고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 19,
+      "technology": 15,
+      "economy": 14,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 3,
+      "startup": 1
+    }
+  },
+  "date": "2026-12-10",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
