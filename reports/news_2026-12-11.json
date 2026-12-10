@@ -1,0 +1,170 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "구글, 멀티모달 Gemini 및 오디오 전사 모델 대폭 업데이트",
+        "summary": "구글이 Gemini Notebook의 환각 현상을 93% 줄인 모델과 앱 내 직접 작동하는 실시간 오디오 전사 모델 2종을 공개했습니다. 또한 크롬 브라우저에서 저장된 AI 스킬을 자동으로 적용하는 기능을 추가해 유저 편의성을 극대화했습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+            "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+          },
+          {
+            "title": "Google’s new Gemini transcription models are built right into the app",
+            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "엔비디아 젠슨 황 CEO, 칩 밀수 방지 위해 AI 클라우드 시스템 소유권 유지 방침 발표",
+        "summary": "엔비디아가 첨단 AI 칩 밀수 및 우회 수출 논란에 대응하기 위해 특정 고객에게 제품을 직접 판매하는 대신 클라우드 시스템의 소유권을 직접 유지하는 통제 정책을 도입합니다. 미 의회 청문회증언을 통해 공개된 이번 조치는 반도체 공급망 통제를 강화하는 전환점이 될 전망입니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+          },
+          {
+            "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+            "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Windows 핵심 취약점(NemesIIS) 대규모 악용 발생 및 안보 위협 확대",
+        "summary": "Windows 운영체제의 심각한 보안 취약점(NemesIIS)을 노린 공격이 대규모로 확산하여 수천 개 기업 및 기관이 피해를 입었습니다. 이와 함께 AI로 제작된 마이크로소프트/엔터프라이즈 악성코드 위협이 전 세계 주요 인프라로 확산되고 있습니다.",
+        "category": "security",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+            "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 환각 개선 (De-hallucination)",
+        "description": "LLM 및 AI 모델의 고질적 문제인 환각 현상을 90% 이상 억제하는 기술이 상용 서비스에 적용되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "자율형 AI 에이전트 (AI Agents)",
+        "description": "쇼핑, 코딩, 회계 처리 등 복잡한 워크플로우를 유저 대신 자동 수행하는 에이전트 서비스 도입이 급증하고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "차세대 스마트 글래스 (AI Eyewear)",
+        "description": "아마존과 구글 등이 AI 멀티모달 에이전트를 탑재한 스마트 글래스 및 웨어러블 디바이스 시장 진출을 가속화하고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 28,
+      "technology": 15,
+      "economy": 2,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 3,
+      "startup": 3
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "AI 데이터센터 투자 불안 및 미 고물가에 뉴욕증시 3%대 급락",
+        "summary": "AI 데이터센터 프로젝트의 자금 조달 경색 우려와 함께 미국 11월 CPI 상승에 따른 연준의 추가 금리 인상 공포가 겹치며 뉴욕증시 3대 지수가 일제히 3% 안팎 급락했다. 이에 따라 글로벌 금융시장과 기술주 전반에 투매가 쏟아지며 시장의 불안감이 증대되고 있다.",
+        "category": "economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "[속보] AI 데이터센터 공사 중단에 추가 긴축 우려까지… 뉴욕증시 3대 지수 3% 안팎 급락",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUF1TUZvenZ5U2VMRWNlZjdSX28yVzBfZUFIVmVfY3lLNkpWUTZLU0tfeUlTT2RHaUN2WkE3UGpVR1FLTnJjREw5WEQ3bGRkb3BlRE9nencxMkQwLTR6YUpMT1VDWDJvRjgteWN4clNtaTBPazVmVUNHUzNPcjh4VnZ6MmtfVjRU?oc=5"
+          },
+          {
+            "title": "[뉴욕증시] 엔스케일·CPI 사이서 터진 '새우등'…3대 지수 3% 안팎↓",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449075"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "오픈AI·앤트로픽 등 글로벌 AI 시장, 비서·업무 도구 에이전트 경쟁 본격화",
+        "summary": "오픈AI가 사용자를 대신해 통화하는 AI 비서 '닷츠'와 16개 에이전트 기반 자동차 설계 솔루션을 선보였고, 앤트로픽은 조직 내 업무 도구 공유 기능 '익스플로어'를 출시했다. AI 기술이 단순 대화를 넘어 실무 전문 엔지니어링 및 통화 대행 등 다각적 영역으로 빠르게 확장되고 있다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218311"
+          },
+          {
+            "title": "앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218312"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "엔비디아 회계 문제 일단락… 젠슨 황 CEO 기본급 1달러 삭감 및 의회 사과",
+        "summary": "엔비디아가 내부 회계 문제로 지연됐던 분기보고서를 연장 기한 내 제출하였으나, 젠슨 황 CEO의 기본급을 1달러로 낮추고 보상을 제한했다. 아울러 젠슨 황 CEO는 자사 AI 칩의 중국 유출 논란과 관련해 미 의회에 출석해 보안 관리 미숙을 공식 사과했다.",
+        "category": "technology",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "엔비디아, 젠슨 황 연봉 1달러로…성과급·주식 보상도 제한",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GbTFzOUpRUHNfRDA2bmJCRWdUWG1sMkdCZVROLUR6NDRUZzl2VDFKbXdldGdvMTFOaFJndl9nR3MyVExQT1V5czQteWEyUQ?oc=5"
+          },
+          {
+            "title": "젠슨 황, 하원 비공개 증언 출석해 &quot;보안 판단 미숙&quot; 사과",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449071"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트",
+        "description": "전화 대행, 자동차 공학 설계, 업무용 소프트웨어 공유 등 복잡한 실무를 자율 수행하는 AI 에이전트 활용이 고도화되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "AI 데이터센터 경색",
+        "description": "AI 인프라 투자를 위한 자금 조달 우려와 추가 금리 인상 가능성이 맞물려 글로벌 증시 하락 요인으로 작용하고 있습니다.",
+        "category": "economy"
+      },
+      {
+        "keyword": "BCI 및 의료 AI",
+        "description": "뉴럴링크의 뇌-컴퓨터 인터페이스 기반 로봇 팔 조종 등 의료 및 생체 기술 분야에서 AI와 로보틱스의 결합이 실용화 단계로 진입하고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 18,
+      "technology": 15,
+      "economy": 14,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 0,
+      "startup": 2
+    }
+  },
+  "date": "2026-12-11",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
