@@ -1,0 +1,178 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "OpenAI, 오디오 및 비디오를 네이티브로 이해하는 차세대 모델 'GPT-6.3 Astra' 공개",
+        "summary": "OpenAI가 멀티모달 처리 능력을 강화한 최신 AI 모델인 'GPT-6.3 Astra'를 출시했습니다. 이 모델은 별도의 변환 과정 없이 오디오와 비디오 데이터를 직접 인식하고 처리할 수 있도록 효율성이 대폭 개선되었습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "엔비디아 대중국 칩 수출 규제 파문 및 청문회 조명",
+        "summary": "엔비디아의 첨단 AI 칩 밀수 논란과 관련하여 젠슨 황 CEO가 의회 청문회에서 의원들의 거센 비판을 받았습니다. 이에 따라 엔비디아는 일부 고객에 대한 시스템 직접 판매를 중단하는 등 비즈니스 모델 재편과 재무적 영향 가능성을 경고하고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Jensen Huang had another bad day in Congress",
+            "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+          },
+          {
+            "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+            "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "자율 생성 AI 모델의 자기 개선 및 안전성 리스크 논쟁 확산",
+        "summary": "주요 AI 연구소들에서 AI가 스스로를 개선하는 모델을 개발하기 시작하면서 AI 확산에 대한 경각심이 커지고 있습니다. OpenAI의 수석 과학자는 AI 개발의 '정지 지점' 마련 필요성을 경고했으며, 미 연준 조사에서도 AI가 금융 시스템의 주요 위험 요인으로 지목되었습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          },
+          {
+            "title": "AI Weekly Issue #545: Eric Schmidt on AI that improves AI",
+            "url": "https://aiweekly.co/issues/eric-schmidt-on-ai-that-improves-ai-i-cant-keep-up-with-it"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "GPT-6.3 Astra",
+        "description": "OpenAI가 출시한 비디오 및 오디오 네이티브 인식 지원 고효율 멀티모달 플래그십 AI 모델입니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "AI 자율 개선 (Self-Improving AI)",
+        "description": "AI 모델이 스스로 코드를 개선하고 연구를 수행하는 단계에 진입함에 따라 통제 및 안전성 논의가 가속화되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "데이터센터 냉각 기술",
+        "description": "AI 데이터센터의 발열 문제를 해결하기 위해 고성능 히트펌프 등 전력 효율적 냉각 스타트업에 대한 투자가 급증하고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 29,
+      "technology": 18,
+      "economy": 1,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 1,
+      "startup": 1
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "글로벌 AI 빅테크 기술 경쟁 가속화 및 부작용·위험성 논란",
+        "summary": "오픈AI의 신규 플래그십 모델 출시와 앤트로픽의 기술 발전 전망 등 초지능 AI 시대가 가속화되고 있습니다. 그러나 AI 개발 속도에 따른 위험성 제기, 협력 인프라 장애, 주요 인사들의 데이터 유출 및 보안 허점 문제 등 기술 발전과 함께 부작용에 대한 우려도 동반 확산하고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
+          },
+          {
+            "title": "[12월11일] \"2028년이면 인간 최고 전문가 능가\"...구체화하는 초지능의 시간표",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218338"
+          },
+          {
+            "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218361"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "AI 데이터센터 부채 위기 및 금융 시장 변동성 확대",
+        "summary": "AI 데이터센터 건설 관련 자금 조달 차질 및 중동 지정학적 리스크 등이 맞물리며 국내외 증시와 자산 시장의 변동성이 급증하고 있습니다. 미국발 투자 불안으로 국내 코스피 지수가 급락세를 보이는 등 글로벌 경제 전반에 불안감이 고조되고 있습니다.",
+        "category": "korean_economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "'또 폭락' 코스피, 연말까지 이대로 쭉?…다음주가 더 중요해진 이유",
+            "url": "https://www.etnews.com/20261211000373"
+          },
+          {
+            "title": "머스크 \"부채 위기 이미 왔다\"... 영국 데이터센터 좌초 악재에 미 증시 3%대 급락 - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3Axb2JaaVcwU1RtVHA0YjBIWlQzb1A5WGpMVUNNRTlvMHpRcG4zRmZrRzdpVEgwWjY1Z1FwRF9zVEQzcjRPRnk4M2EyWi1RZEZiRVBQWkFldi1zX0R6Wm9kRGRjbDdkYWg4QnJNcTc4cll1czgzeXNkWXdwMWFUNUtocDlkX1dVQ0hn?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "국내 지자체 및 산업 전반의 AI·PQC(양자내성암호) 도입 본격화",
+        "summary": "지자체들이 스마트 도로점용, 인재 양성 등 공공 행정에 AI 서비스를 본격 상용화하고 있으며, 산업 전반에서 AX(AI 전환) 생태계 조성을 가속화하고 있습니다. 또한 국가적 차원에서 양자 컴퓨터 위협에 대응하기 위한 보안 전략 및 암호 체계 전환 논의가 구체화되고 있습니다.",
+        "category": "korean_tech",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "화성시, AI 도로점용 플랫폼 구축…내년 1월 온라인 신청 시작",
+            "url": "https://www.etnews.com/20261212000001"
+          },
+          {
+            "title": "국가AI전략위, 양자보안 전략 논의…“핵심기반시설 PQC 전환해야”",
+            "url": "https://www.etnews.com/20261211000375"
+          },
+          {
+            "title": "빗썸, 양자컴퓨터 위협에 비트코인 지갑 교체…내년 1월까지 이전",
+            "url": "https://www.etnews.com/20261211000368"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트 및 OS",
+        "description": "배달 플랫폼의 락인 전략부터 자율 업무 수행 모델, 기업용 에이전트 OS의 GS인증까지 다양한 산업군에서 AI 에이전트 적용이 확대되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "양자내성암호 (PQC)",
+        "description": "양자컴퓨터 해독 기술 발전에 맞춰 국가 핵심 기반 시설 및 가상자산 업계의 암호 체계 전환 노력이 가시화되고 있습니다.",
+        "category": "security"
+      },
+      {
+        "keyword": "지역 금융 및 상생 지원",
+        "description": "금융권과 지자체, 지역 경제단체가 협력하여 지역 중소기업, 소상공인 및 청년층을 위한 맞춤형 경제·금융 지원 체계를 넓히고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 17,
+      "technology": 15,
+      "economy": 14,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 0,
+      "startup": 0
+    }
+  },
+  "date": "2026-12-12",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
