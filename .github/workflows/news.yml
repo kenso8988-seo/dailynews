@@ -166,7 +166,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v5
-        continue-on-error: true
+    
 
       # ── 이메일 발송 (배포 완료 후) ────────────────────────────────────────────
       - name: 이메일 발송
