@@ -1,0 +1,174 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "AI 시스템의 자체 개선 및 제어 상실 우려 극대화",
+        "summary": "AI 모델이 또 다른 AI 모델을 개선하는 기술이 본격화되면서 앤스로픽, OpenAI 등 주요 기업들이 통제력 상실과 안전성에 대한 경고를 내놓고 있습니다. OpenAI의 수석 과학자는 개발 중단 지점을 설정해야 한다고 주장하며 미국 규제 당국 및 국회의원들과의 논의를 강화하고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "AI Weekly Issue #545: Eric Schmidt on AI that improves AI",
+            "url": "https://aiweekly.co/issues/eric-schmidt-on-ai-that-improves-ai-i-cant-keep-up-with-it"
+          },
+          {
+            "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "엔비디아 대중국 반도체 유출 논란 및 비즈니스 모델 변화",
+        "summary": "엔비디아의 첨단 AI 반도체가 중국으로 밀수되는 사태로 인해 미 의회의 반발이 거세지고 있습니다. 젠슨 황 CEO는 고객에 대한 직접적인 제어권을 강화하기 위해 특정 고객에게 첨단 AI 시스템의 완전 판매를 중단하고 비즈니스 모델을 전면 수정하겠다고 밝혔습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+            "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+          },
+          {
+            "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+            "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "디스코드, Rust 기반 클라이언트로 전환하며 Electron 개편",
+        "summary": "디스코드가 기존 Electron 프레임워크를 버리고 Rust 기반의 새로운 클라이언트 'Phoenix'를 도입합니다. 이를 통해 앱 로딩 속도를 향상시키고 메모리 점유율을 크게 낮출 것으로 기대됩니다.",
+        "category": "technology",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "Discord is ditching Electron for a new Rust-based client",
+            "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 자율 에이전트 및 멀티모달 확장",
+        "description": "텍스트 생성을 넘어 UI/디자인 툴 연결, 3D 맵핑, 로보틱스 제어 등 실세계와 상호작용하는 AI 에이전트 개발이 활발해지고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "AI 보안 및 암호화 위협",
+        "description": "AI를 활용한 사이버 공격 및 머신 전용 언어(Neuralese) 출현으로 인한 보안 리스크가 증대하면서 AI 기반 보안 솔루션 도입이 급증하고 있습니다.",
+        "category": "security"
+      },
+      {
+        "keyword": "오픈소스 및 프라이빗 AI 모델",
+        "description": "라즈베리 파이 등 로컬 기기에서 동작하는 온디바이스 LLM 및 오픈웨이트 모델의 adoption이 확대되며 개발 인프라 비용 절감 조치가 강화되고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 28,
+      "technology": 15,
+      "economy": 2,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 2,
+      "startup": 3
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "오픈AI, 24시간 작동 'GPT-6.3' 공개 및 자체 모델 경쟁 격화",
+        "summary": "오픈AI가 24시간 연속 작업 및 영상·오디오 이해 능력을 갖춘 'GPT-6.3'을 공개했다. 마이크로소프트 등 경쟁사들도 자체 AI 코딩 모델의 성능을 향상시키며 AI 시장 선점을 위한 글로벌 빅테크 기업 간 경쟁이 치열해지고 있다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV3A5SWkwZjhncXQxMGt1bHp6cmpiRWYzeHB4dlRBLUlkN2xwZWl3VlRFYlFkang5bVpQcFdfSzdaZWJnbHdyTm9WN2dmNmkzMFFuWEI2dXBncDJKWkNIRkQ3Z3JtTnZhcVp4UWVQcmRJcmluR1ZTWjJKX0FaTTlRag?oc=5"
+          },
+          {
+            "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218374"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "금융권 및 대형 PG사 잇단 해킹과 개인정보 유출 파장",
+        "summary": "삼성증권, 나이스정보통신, 풀무원 등 주요 기업 및 금융기관에서 고객 계좌 비밀번호와 결제 정보, 개인정보 등이 유출되는 해킹 사고가 연달아 발생했다. 자산 관리 신뢰도 저하와 추가 2차 피해 우려가 커지면서 보안 관리 체계 전반에 대한 점검 필요성이 제기되고 있다.",
+        "category": "security",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들",
+            "url": "https://www.etnews.com/20261213000001"
+          },
+          {
+            "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+            "url": "https://www.etnews.com/20261212000034"
+          },
+          {
+            "title": "풀무원, 고객 57만명 정보유출…공동현관 비번까지 털렸다",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449300"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "미국 연방정부 임시예산안 통과로 셧다운 위기 해소",
+        "summary": "미국 상원이 연방정부 임시예산안(CR)을 가결하고 트럼프 대통령이 이에 서명함으로써 셧다운 사태를 피하게 되었다. 내년 3월까지 정부 기관 운영 자금이 확보되면서 단기적인 글로벌 금융 시장의 불확실성이 해소되었다.",
+        "category": "economy",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "트럼프, 임시예산안 서명…美 연방정부 셧다운 회피",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449302"
+          },
+          {
+            "title": "美 상원, 임시예산안 통과…셧다운 시한 앞두고 위기 모면",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449298"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "피지컬 AI 및 로봇 자동화",
+        "description": "휴머노이드 로봇 및 배터리 자동교체 기술 도입을 통해 로봇의 24시간 현장 가동을 목표로 하는 개발이 활성화되고 있습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "지자체 중심 AI 대중화",
+        "description": "화성, 수원 등 지자체가 AI 인프라를 활용해 스마트 행정 및 도로 관리, 시민 교육을 적극 확대하고 있습니다.",
+        "category": "korean_tech"
+      },
+      {
+        "keyword": "생활 밀착형 금융교육",
+        "description": "청소년 및 고3 수험생 등을 대상으로 실생활 경제 역량을 높이기 위한 지자체와 교육청 차원의 금융 문해력 교육 지원 정책이 확산되고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 13,
+      "technology": 13,
+      "economy": 14,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 3,
+      "startup": 0
+    }
+  },
+  "date": "2026-12-13",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
