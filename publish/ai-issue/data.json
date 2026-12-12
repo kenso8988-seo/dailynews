@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "issues": [
+    {
+      "date": "2026-12-13",
+      "period": "2026-12-07 ~ 2026-12-13",
+      "top3": [
+        "OpenAI, 차세대 플래그십 모델 'GPT-6.3 Astra' 전격 공개",
+        "OpenAI, 11월 실적 목표 미달 및 엔터프라이즈 사업 부진",
+        "AI 에이전트의 수익 창출 능력 검증 결과, 전원 실패"
+      ],
+      "category_counts": {
+        "model": 2,
+        "service": 3,
+        "research": 2,
+        "policy": 1,
+        "industry": 2,
+        "infra": 0,
+        "investment": 0
+      },
+      "stats": {
+        "total": 10,
+        "en": 10,
+        "ko": 0,
+        "sent_to_ai": 10
+      }
+    },
     {
       "date": "2026-12-06",
       "period": "2026-11-30 ~ 2026-12-06",
