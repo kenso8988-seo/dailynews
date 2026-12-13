@@ -174,6 +174,18 @@ def build_archive_ctx(pages: list[tuple[str, str]] = None) -> dict:
     stock_items = _from_json(f"{DOCS_DIR}/stock/data.json")
     ai_items    = _from_json(f"{DOCS_DIR}/ai-issue/data.json")
 
+    # 안전망: 이번 빌드에서 만든 날짜가 JSON 기록에 아직 없더라도 목록에서 빠지지 않게 보강
+    # (순서가 어긋나거나 JSON 기록이 실패해도 오늘 자가 아카이브에서 누락되지 않도록)
+    if pages:
+        known = {i["date"] for i in items}
+        missing = [
+            {"date": d, "display": _fmt_date(d)}
+            for d, _ in pages
+            if d and d not in known
+        ]
+        if missing:
+            items = sorted(items + missing, key=lambda i: i["date"], reverse=True)
+
     return {
         "display_date": "전체 목록",
         "date_str":     "",
@@ -337,12 +349,6 @@ def build(theme_name: str | None = None,
         reports_data.append({k: v for k, v in data.items() if k not in ("news_en", "news_ko")})
         print(f"  + news/{date_str}.html + {date_str}.json [{active_theme}]")
 
-    # archive.html
-    archive_ctx = build_archive_ctx(pages)
-    archive_html = theme.render_archive(archive_ctx)
-    Path(DOCS_DIR, "archive.html").write_text(archive_html, encoding="utf-8")
-    print("  + archive.html")
-
     # news/data.json (SPA용 — news_en/news_ko 제외, 경량 인덱스)
     # --from 빌드 시에는 기존 JSON 데이터와 병합
     json_path = Path(DOCS_DIR, "news/data.json")
@@ -372,6 +378,14 @@ def build(theme_name: str | None = None,
     Path(DOCS_DIR, "news/reports.json").write_text(
         json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8"
     )
+
+    # archive.html — 반드시 news/data.json 기록 뒤에 렌더링
+    # (build_archive_ctx 가 data.json 을 읽어 날짜 목록을 만들기 때문에,
+    #  앞에서 렌더링하면 오늘 자 리포트가 다음 빌드에야 목록에 나타나는 순서 버그가 있었음)
+    archive_ctx = build_archive_ctx(pages)
+    archive_html = theme.render_archive(archive_ctx)
+    Path(DOCS_DIR, "archive.html").write_text(archive_html, encoding="utf-8")
+    print(f"  + archive.html ({len(archive_ctx['items'])}개 뉴스)")
 
     # search index
     build_search_index()
