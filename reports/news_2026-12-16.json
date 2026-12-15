@@ -1,0 +1,172 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "Google, PC 제어 가능한 자율형 'Gemini Computer Use' 무료 공개 및 Apple 에코시스템 통합",
+        "summary": "구글이 macOS용 Gemini 앱을 통해 데스크톱 내 반복적이고 번거로운 작업을 자동으로 수행하는 'Computer Use' 기능을 무료로 공개했습니다. 또한 메일, 메시지 등 Apple 주요 앱과의 통합을 지원하며 기존의 주도적 대화형 AI(Gemini Agent) 스타일을 강화하고 있습니다. 이를 통해 자율형 AI 에이전트 생태계 주도권을 다지는 모양새입니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Gemini’s computer use is now free on Mac",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+          },
+          {
+            "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94ODRzMmtHdGE3VS1jTVk2WjFEQmFmN3pZTEVoOUNhdFhZLWdOeGV6NS1Ba29kdVF5SnRwa3EwalBpUi1STno2VUpuSEEyVFluLTVScVRIVXdSVXlZdHpCenBUbkJON1pNdnlz?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Nvidia, Jev에 대응하는 첫 오픈 웨이트 의사결정 모델 발표",
+        "summary": "엔비디아가 텍스트 생성 대신 특정 입력을 통해 최적의 의사결정을 지원하는 첫 오픈 웨이트 기반 의사결정(Decision) AI 모델을 출시했습니다. 자율주행, 로보틱스, 데이터 분석 분야에서 의사결정 모델 경쟁이 가열되는 가운데 나온 주요 행보입니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "AI 에이전트 대상 신종 사이버 공격 및 보안 우려 확산",
+        "summary": "코딩 및 자동화 업무를 수행하는 AI 에이전트의 설정 파일을 위·변조하여 시스템을 침해하는 신종 사이버 공격이 등장했습니다. 기업들의 95%가 AI를 도입했음에도 보안 대책을 갖춘 기업은 10%에 불과하다는 보고서가 발표되며 AI 보안 위협에 대한 주의가 요구됩니다.",
+        "category": "security",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "A new kind of cyberattack is targeting coding agents",
+            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+          },
+          {
+            "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+            "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI Computer Use (컴퓨터 자율 사용 AI)",
+        "description": "사용자 화면을 인식하고 데스크톱 앱을 직접 제어하여 이메일 작성, 일정 관리 등의 작업을 자동 처리하는 기술입니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "Decision Models (의사결정 모델)",
+        "description": "텍스트 생성을 넘어 최적의 선택지 선택 및 액션 수행에 특화된 새로운 형태의 AI 모델 트렌드입니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "Physical AI & Robotics (물리적 AI 및 로보틱스)",
+        "description": "생각(추론)을 넘어 실세계 이동 및 정교한 동작 제어를 학습하는 휴머노이드·가정용 로보틱스 기술입니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 28,
+      "technology": 15,
+      "economy": 2,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 2,
+      "startup": 1
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "LG이노텍, 차세대 AI 반도체 기판(FC-BGA)에 3조 원 대규모 설비 투자 단행",
+        "summary": "LG이노텍이 인공지능(AI) 시대 고성능 반도체 기판 수요 급증에 선제 대응하기 위해 총 3조 원 규모의 대대적인 투자를 발표했습니다. 한국과 베트남을 중심 생산거점으로 삼아 하이엔드 FC-BGA 신공장 구축 및 기존 설비 고도화에 나설 예정입니다.",
+        "category": "technology",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
+            "url": "https://www.etnews.com/20261215000414"
+          },
+          {
+            "title": "LG이노텍, 반도체 기판 ‘3조 승부수’ 띄운다…韓·베트남에 생산거점",
+            "url": "https://www.mk.co.kr/news/business/12235208"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "공공 SW·ICT 시장 7.3조 원 달성 및 AI 사업 규모 1조 원 돌파",
+        "summary": "정부 및 공공기관의 내년 소프트웨어(SW) 및 ICT 장비 사업 예정액이 7조 원을 돌파한 가운데, AI 관련 구축 사업만 1조 원을 넘어섰습니다. SW 산업계는 창립 20주년을 앞두고 AI 시대 공공 SW 단가 개선과 글로벌 시장 진출 가속화를 선언했습니다.",
+        "category": "technology",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "몸집키운 공공 SW·ICT 시장 '7.3조 장터'…AI 사업도 1조 돌파",
+            "url": "https://www.etnews.com/20261215000443"
+          },
+          {
+            "title": "“AI 시대에도 SW 제값 받아야”…KOSW, 창립 20주년 앞두고 재도약 선언",
+            "url": "https://www.etnews.com/20261215000444"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "AI 에이전트 기술의 대중화와 사이버 보안 리스크 확대",
+        "summary": "오픈AI와 앤트로픽 등이 업무용 에이전트 통합과 자동화 위젯 제작 기능을 공개하며 AI 대중화가 가속화되고 있습니다. 그러나 AI 코딩 에이전트를 노린 악성 웜 공격과 글로벌 사이버 해킹 위험이 증가함에 따라 안랩 등 보안 산업의 중요성이 크게 부각되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
+          },
+          {
+            "title": "5000억의 남자…안랩 주식 평가액 1년 만에 4000억 넘게 늘어",
+            "url": "https://www.etnews.com/20261215000407"
+          },
+          {
+            "title": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218480"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트 (AI Agent)",
+        "description": "일반 대화, SW 개발, 결제 연동, 문서 처리 등 다양한 업무를 자율적으로 수행하는 AI 에이전트 서비스가 주요 빅테크 및 스타트업의 핵심 경쟁력으로 부상하고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "FC-BGA 기판 투자",
+        "description": "AI 하이엔드 반도체 시장 성장에 발맞추어 국내 대기업들이 차세대 반도체 기판 설비에 조 단위 투자를 잇달아 단행하고 있습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "지방 부동산 부실 PF",
+        "description": "부동산 경기 둔화와 부실 PF 여파로 지방 상업용 및 개발용 토지의 공매 유찰이 이어지는 등 금융권의 자금 회수 불안감이 지속되고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 22,
+      "technology": 16,
+      "economy": 13,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 3,
+      "startup": 1
+    }
+  },
+  "date": "2026-12-16",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
