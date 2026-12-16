@@ -141,6 +141,7 @@ def _card(idx: int, total: int, content: str, date_disp: str,
 def _html_wrapper(title: str, css: str, cards_html: str) -> str:
     return f"""<!DOCTYPE html>
 <html lang="ko"><head>
+<meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8"><meta name="viewport" content="width=1080">
 <title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">

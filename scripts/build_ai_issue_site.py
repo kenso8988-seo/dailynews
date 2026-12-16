@@ -246,6 +246,7 @@ def main():
         redirect_html = f"""<!DOCTYPE html>
 <html>
 <head>
+  <meta name="robots" content="noindex, nofollow">
   <meta charset="utf-8">
   <title>Redirecting...</title>
   <meta http-equiv="refresh" content="0; url={latest_date}.html">
