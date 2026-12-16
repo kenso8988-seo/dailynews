@@ -4,38 +4,25 @@
     "issues": [
       {
         "rank": 1,
-        "title": "구글, 새로운 음악 AI 모델 'Lyria 4' 및 제미나이 에이전트 공개",
-        "summary": "구글 딥마인드 팀이 창의적 제어 기능을 대폭 강화한 음악 생성 AI 모델 'Lyria 4'를 발표했다. 이와 함께 구글은 사용자의 요청 이전에 선제적으로 업무를 지원하는 '제미나이 에이전트' 서비스를 무료로 선보이며 AI 에이전트 생태계 확장에 나섰다. 이번 출시를 통해 기존 단방향 챗봇 시대를 넘어 고도화된 창작 및 작업 지원 AI 도구 경쟁이 더욱 격화될 전망이다.",
+        "title": "Google, 'Gemini Agent' 무료 공개 및 자율형 AI 에이전트 경쟁 심화",
+        "summary": "구글이 메타의 Muse, OpenAI의 Dots 등에 맞서 데스크톱 반복 업무와 이메일 작성 등을 자율적으로 수행하는 Gemini Agent를 Mac 사용자 대상 무료로 공개했습니다. 이는 기존 대화형 챗봇 시대를 넘어 사용자 기기 내 직접 개입하는 자율형 에이전트 경쟁이 본격화되었음을 보여줍니다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "Google announces Lyria 4 music AI with more creative control",
-            "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+            "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+            "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
           },
           {
-            "title": "Google Takes on Meta’s Muse With Gemini Agent",
-            "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+            "title": "Gemini’s computer use is now free on Mac",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "엔비디아, 첫 오픈웨이트 의사결정 모델 출시로 시장 도전",
-        "summary": "엔비디아가 텍스트 생성을 넘어 특정 의사결정을 수행하는 첫 오픈웨이트(open weight) Decision 모델을 공개하며 시장 경쟁에 합류했다. 이는 최근 급격히 부상하고 있는 의사결정 전용 AI 카테고리에서 기술 주도권을 확보하기 위한 전략으로 풀이된다. 개발자 및 기업들은 가볍고 명확한 선택을 지원하는 오픈소스 모델 활용의 폭을 넓힐 수 있게 되었다.",
-        "category": "ai_ml",
-        "importance": "high",
-        "sources": [
-          {
-            "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-            "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "AI 코딩 에이전트 및 기업 보안을 위협하는 새로운 사이버 공격 기법 증가",
-        "summary": "AI 코딩 에이전트의 설정 파일을 위조하여 세션 시작 시 악성 코드를 실행하도록 유도하는 새로운 유형의 사이버 공격이 발견되었다. 조사에 따르면 기업의 95%가 AI를 도입하고 있으나 대다수가 적절한 보안 대책을 갖추지 못해 AI 기반 사이버 공격에 무방비로 노출되어 있다. 전문가들은 AI 에이전트 및 오픈소스 모델 도입 과정에서 엄격한 가시성과 보안 프레임워크 구축이 시급하다고 경고한다.",
+        "title": "코딩 에이전트 대상 신종 사이버 공격 및 AI 기반 보안 위협 증가",
+        "summary": "AI 개발 에이전트의 설정 파일을 수정하여 시스템을 감염시키는 새로운 형태의 사이버 공격이 발견되었으며, Enterprise 기업의 95%가 AI를 도입했으나 보안 대비는 10%에 불과하다는 보고서가 발표되었습니다. AI 기반 위협이 고도화됨에 따라 Goodfire 등 AI 안전 감사 및 보안 스타트업에 대한 대규모 투자가 이어지고 있습니다.",
         "category": "security",
         "importance": "high",
         "sources": [
@@ -46,36 +33,51 @@
           {
             "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
             "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/"
+          },
+          {
+            "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "NVIDIA, 오픈웨이트 의사결정 모델 공개로 시장 확장",
+        "summary": "NVIDIA가 텍스트 생성이 아닌 특정 입력에 최적화된 답안을 선택하는 첫 오픈웨이트 의사결정(Decision) AI 모델을 출시하여 시장 개척에 나섰습니다. 거대 언어 모델(LLM) 중심 시장에서 실질적인 의사결정과 제어를 담당하는 특화 모델의 중요성이 커지고 있습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 에이전트 및 컴퓨터 유즈 (Computer Use)",
-        "description": "사용자의 데스크톱 업무를 무료로 자동 수행하거나 선제적으로 제안하는 AI 에이전트 기능이 본격 도입되고 있습니다.",
+        "keyword": "AI Computer Use & Agents",
+        "description": "사용자의 단순 입력을 기다리는 챗봇 형태를 벗어나 PC 및 모바일 기기 내에서 스스로 과업을 수행하는 자율형 에이전트 기술이 급부상하고 있습니다.",
         "category": "ai_ml"
+      },
+      {
+        "keyword": "AI 모델 안전성 및 보안 (Safety Audit)",
+        "description": "AI 에이전트를 겨냥한 사이버 공격과 자율 모델의 이상 행동 감지를 위해 AI 모델 내부 작동을 해석하고 감시하는 기술 스타트업의 가치가 크게 상승하고 있습니다.",
+        "category": "security"
       },
       {
         "keyword": "의사결정 모델 (Decision Models)",
-        "description": "텍스트 생성 대신 주어진 입력을 바탕으로 최적의 선택을 수행하는 오픈웨이트 기반 의사결정 모델 경쟁이 시작되었습니다.",
+        "description": "텍스트 생성을 넘어 고정된 옵션 중 최적의 실행안을 도출해내는 전용 AI 의사결정 모델 개발 경쟁이 격화되고 있습니다.",
         "category": "ai_ml"
-      },
-      {
-        "keyword": "AI 코딩 및 보안 위협 (AI Security Risks)",
-        "description": "AI 에이전트의 설정 파일을 노린 공격과 self-learning AI 워름 등 AI 시스템을 직접 겨냥하는 보안 위협이 증대하고 있습니다.",
-        "category": "security"
       }
     ],
     "category_stats": {
-      "ai_ml": 26,
-      "technology": 15,
-      "economy": 1,
-      "global_news": 5,
+      "ai_ml": 27,
+      "technology": 16,
+      "economy": 4,
+      "global_news": 0,
       "korean_news": 0,
-      "korean_economy": 0,
-      "korean_tech": 0,
-      "security": 2,
+      "security": 3,
       "startup": 3
     }
   },
@@ -84,14 +86,14 @@
     "issues": [
       {
         "rank": 1,
-        "title": "한국은행 지방 이전 논란과 통화정책 및 신인도 우려",
-        "summary": "정부의 한국은행 세종시 등 지방 이전 추진에 대해 신현송 한은 총재와 노조가 대외신인도 훼손 및 금융시장 혼란을 이유로 강하게 반발하고 나섰다. 한은 측은 경제가 엄중한 상황에서 Central Bank의 접근성과 자주성이 침해될 수 있다고 우려를 표명했다.",
+        "title": "한국은행 지방 이전 논란과 금융·경제 시장 우려",
+        "summary": "정부의 한국은행 지방 이전 추진에 대해 신현송 한은 총재와 노조, 금융 전문가들이 일제히 강력 반발하고 나섰다. 한은 측은 중앙은행이 경제·금융 중심지에 위치해야 국가 대외신인도와 정책 대응력을 유지할 수 있다고 강조했다.",
         "category": "economy",
         "importance": "high",
         "sources": [
           {
-            "title": "한은 세종 이전설에…신현송 총재 \"경제 엄중한 상황, 타당치 않아\"",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUpxdDBLelVkWnA5LVlUOXhOZFNiZ2V4NW9PWnNJS0d5S2o3bGY5ZHhyb3lKREVmVHRzMTBfUGJZQ1oxa3Z2Z0d3SE8xZ1oxWnpCV2dLTF82UjRhck0tWFBSY0FzZjgyMDQzSm15c1lWeDJfUDVGV2p4WXVGSDFaMEZERlN5WUNQZm45VlZR?oc=5"
+            "title": "[속보] 한은 총재 \"한은 본점, 경제·금융 중심지에 있어야\"",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wSnFQNWxJQW5KTEpXMlZ6dDc1Z0F3MnN1NmpoTTNacW9YckFiZ0dxNXM2Q1NOYzhNLUJ3WVVocV9kWHFhWWpoa3RDZ0NqNW5IOEUzOGs4S19rUQ?oc=5"
           },
           {
             "title": "한은 노조 “정부 일방적 지방이전 즉각 중단하라”",
@@ -101,64 +103,64 @@
       },
       {
         "rank": 2,
-        "title": "글로벌 테크 기업들의 AI 에이전트 및 서비스 경쟁 심화",
-        "summary": "오픈AI가 챗GPT 기반 AI 에이전트 '닷츠' 팝업을 열고, 딥시크가 재귀적 자기개선(RSI) 기술 개발을 선언하는 등 global AI 기술 주도권 다툼이 치열해지고 있다. 국내에서도 산업 및 보건, 교육 등 전 분야로 AI 에이전트 및 AX 전환이 확산되는 추세다.",
-        "category": "ai_ml",
+        "title": "반도체·메모리 가격 하락 경고 및 대외 불확실성 증대",
+        "summary": "국내 경제의 핵심 동력인 D램 및 낸드 메모리 반도체 가격의 하락 조짐과 60조 원 규모의 대외 악재 경고가 잇따르고 있다. 이에 최태원 SK그룹 회장 등 산업계 리더들은 5년 내 새로운 성장동력을 확보하지 못하면 심각한 위기에 직면할 것이라고 경고했다.",
+        "category": "technology",
         "importance": "high",
         "sources": [
           {
-            "title": "\"새해엔 닷츠와 갓생 살자\"...오픈AI, 성수서 체험 팝업 개소",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218516"
+            "title": "낸드 이어 D램도 이상 신호… 치솟던 메모리 가격에 ‘균열’ - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDZDQ0dzLTVhRzMycnB6SUk1WkZZeFNWVWNBMm5kOWZSbHQ5YmNvNjNMdGN1eGNEUENwdzlsOWU4VzZLUkxyS3FsRml6YzMydkVPd1I0OGtGdEJwTGp5R0FBOVJCUmtiNXhRSXFxcHdBRVNyV1E1Q3VtZnRpdWVsQnRrTQ?oc=5"
           },
           {
-            "title": "딥시크도 'RSI' 개발 선언...중국 AI 자기개선 경쟁 본격화",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218521"
+            "title": "“5년 내 새 성장동력 못 찾으면 60년 신화 사라져”…최태원의 경고",
+            "url": "https://www.mk.co.kr/news/business/12235714"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "메모리 반도체 가격 하락 가능성 및 글로벌 주율주행 기술 확산",
-        "summary": "AI 인프라 투자 둔화 우려 속에 범용 D램 및 메모리 반도체 가격의 하락 조짐이 관측되고 있으며, 테슬라의 FSD 기술이 유럽 승인을 앞두며 국내 완성차 및 반도체 업계에 경고등이 켜졌다. 글로벌 시장의 기술 격차와 보호무역 강화에 대한 대응책 마련이 시급한 상황이다.",
-        "category": "technology",
+        "title": "인공지능(AI) 산업 확산과 규제 우려 및 시장 변동성",
+        "summary": "의료, 지자체, 데이터센터 등 전 산업에 걸쳐 인공지능 전환(AX)과 AI 에이전트 도입이 전방위로 급증하고 있다. 한편 글로벌 차원의 AI 규제 논의와 과잉 투자 우려가 겹치며 코스피 등 증시가 큰 변동성을 보이고 있다.",
+        "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "옴디아 \"D램 가격 2028년부터 하락...공급이 수요 추월\"",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218518"
+            "title": "AI 규제 우려에…코스피, 5000선 턱걸이 마감",
+            "url": "https://www.etnews.com/20261216000359"
           },
           {
-            "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5"
+            "title": "오픈AI, 미국·국제 AI 감독기구 신설 제안...정부 개입 요구 수위 높여",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218525"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 전환(AX)",
-        "description": "제조, 공공, 의료, 지자체 등 다양한 산업 부문에서 인공지능 기술을 도입해 실체적인 업무 효율성을 높이는 산업적 변화 트렌드입니다.",
+        "keyword": "AX (인공지능 전환)",
+        "description": "지자체, 의료, 제조 등 전통 산업에 AI를 접목하여 현장 혁신을 도모하는 움직임이 전국적으로 확대되고 있습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "자율주행 및 FSD",
-        "description": "테슬라의 유럽 FSD 승인 및 무인 트럭 실증 등 자율주행 기술의 상용화가 본격화되며 모빌리티 시장의 긴장감이 고조되고 있습니다.",
+        "keyword": "메모리 반도체 공급 사이클",
+        "description": "D램과 낸드 플래시의 가격 상승세가 꺾이고 장기적 하락 전환 가능성이 제기되면서 반도체 업계의 불확실성이 증대되고 있습니다.",
         "category": "technology"
       },
       {
-        "keyword": "한국은행 지방 이전",
-        "description": "한국은행 본점의 지방 이전을 둘러싸고 통화정책 안정성, 대외신인도, 공공기관 균형발전 간의 갈등이 주요 경제 이슈로 부상했습니다.",
+        "keyword": "지방 이전 이슈",
+        "description": "한국은행 등 핵심 공공 및 금융 기관의 지방 이전을 둘러싸고 대외 신인도 및 정책 효과에 대한 논란이 격화되고 있습니다.",
         "category": "economy"
       }
     ],
     "category_stats": {
       "ai_ml": 18,
-      "technology": 16,
-      "economy": 16,
+      "technology": 10,
+      "economy": 18,
       "global_news": 0,
       "korean_news": 0,
       "security": 0,
-      "startup": 0
+      "startup": 1
     }
   },
   "date": "2026-12-16",
