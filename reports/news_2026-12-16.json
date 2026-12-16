@@ -4,25 +4,25 @@
     "issues": [
       {
         "rank": 1,
-        "title": "Google, PC 제어 가능한 자율형 'Gemini Computer Use' 무료 공개 및 Apple 에코시스템 통합",
-        "summary": "구글이 macOS용 Gemini 앱을 통해 데스크톱 내 반복적이고 번거로운 작업을 자동으로 수행하는 'Computer Use' 기능을 무료로 공개했습니다. 또한 메일, 메시지 등 Apple 주요 앱과의 통합을 지원하며 기존의 주도적 대화형 AI(Gemini Agent) 스타일을 강화하고 있습니다. 이를 통해 자율형 AI 에이전트 생태계 주도권을 다지는 모양새입니다.",
+        "title": "구글, 새로운 음악 AI 모델 'Lyria 4' 및 제미나이 에이전트 공개",
+        "summary": "구글 딥마인드 팀이 창의적 제어 기능을 대폭 강화한 음악 생성 AI 모델 'Lyria 4'를 발표했다. 이와 함께 구글은 사용자의 요청 이전에 선제적으로 업무를 지원하는 '제미나이 에이전트' 서비스를 무료로 선보이며 AI 에이전트 생태계 확장에 나섰다. 이번 출시를 통해 기존 단방향 챗봇 시대를 넘어 고도화된 창작 및 작업 지원 AI 도구 경쟁이 더욱 격화될 전망이다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "Gemini’s computer use is now free on Mac",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+            "title": "Google announces Lyria 4 music AI with more creative control",
+            "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
           },
           {
-            "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94ODRzMmtHdGE3VS1jTVk2WjFEQmFmN3pZTEVoOUNhdFhZLWdOeGV6NS1Ba29kdVF5SnRwa3EwalBpUi1STno2VUpuSEEyVFluLTVScVRIVXdSVXlZdHpCenBUbkJON1pNdnlz?oc=5"
+            "title": "Google Takes on Meta’s Muse With Gemini Agent",
+            "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "Nvidia, Jev에 대응하는 첫 오픈 웨이트 의사결정 모델 발표",
-        "summary": "엔비디아가 텍스트 생성 대신 특정 입력을 통해 최적의 의사결정을 지원하는 첫 오픈 웨이트 기반 의사결정(Decision) AI 모델을 출시했습니다. 자율주행, 로보틱스, 데이터 분석 분야에서 의사결정 모델 경쟁이 가열되는 가운데 나온 주요 행보입니다.",
+        "title": "엔비디아, 첫 오픈웨이트 의사결정 모델 출시로 시장 도전",
+        "summary": "엔비디아가 텍스트 생성을 넘어 특정 의사결정을 수행하는 첫 오픈웨이트(open weight) Decision 모델을 공개하며 시장 경쟁에 합류했다. 이는 최근 급격히 부상하고 있는 의사결정 전용 AI 카테고리에서 기술 주도권을 확보하기 위한 전략으로 풀이된다. 개발자 및 기업들은 가볍고 명확한 선택을 지원하는 오픈소스 모델 활용의 폭을 넓힐 수 있게 되었다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
@@ -34,8 +34,8 @@
       },
       {
         "rank": 3,
-        "title": "AI 에이전트 대상 신종 사이버 공격 및 보안 우려 확산",
-        "summary": "코딩 및 자동화 업무를 수행하는 AI 에이전트의 설정 파일을 위·변조하여 시스템을 침해하는 신종 사이버 공격이 등장했습니다. 기업들의 95%가 AI를 도입했음에도 보안 대책을 갖춘 기업은 10%에 불과하다는 보고서가 발표되며 AI 보안 위협에 대한 주의가 요구됩니다.",
+        "title": "AI 코딩 에이전트 및 기업 보안을 위협하는 새로운 사이버 공격 기법 증가",
+        "summary": "AI 코딩 에이전트의 설정 파일을 위조하여 세션 시작 시 악성 코드를 실행하도록 유도하는 새로운 유형의 사이버 공격이 발견되었다. 조사에 따르면 기업의 95%가 AI를 도입하고 있으나 대다수가 적절한 보안 대책을 갖추지 못해 AI 기반 사이버 공격에 무방비로 노출되어 있다. 전문가들은 AI 에이전트 및 오픈소스 모델 도입 과정에서 엄격한 가시성과 보안 프레임워크 구축이 시급하다고 경고한다.",
         "category": "security",
         "importance": "high",
         "sources": [
@@ -52,29 +52,31 @@
     ],
     "trends": [
       {
-        "keyword": "AI Computer Use (컴퓨터 자율 사용 AI)",
-        "description": "사용자 화면을 인식하고 데스크톱 앱을 직접 제어하여 이메일 작성, 일정 관리 등의 작업을 자동 처리하는 기술입니다.",
+        "keyword": "AI 에이전트 및 컴퓨터 유즈 (Computer Use)",
+        "description": "사용자의 데스크톱 업무를 무료로 자동 수행하거나 선제적으로 제안하는 AI 에이전트 기능이 본격 도입되고 있습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "Decision Models (의사결정 모델)",
-        "description": "텍스트 생성을 넘어 최적의 선택지 선택 및 액션 수행에 특화된 새로운 형태의 AI 모델 트렌드입니다.",
+        "keyword": "의사결정 모델 (Decision Models)",
+        "description": "텍스트 생성 대신 주어진 입력을 바탕으로 최적의 선택을 수행하는 오픈웨이트 기반 의사결정 모델 경쟁이 시작되었습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "Physical AI & Robotics (물리적 AI 및 로보틱스)",
-        "description": "생각(추론)을 넘어 실세계 이동 및 정교한 동작 제어를 학습하는 휴머노이드·가정용 로보틱스 기술입니다.",
-        "category": "technology"
+        "keyword": "AI 코딩 및 보안 위협 (AI Security Risks)",
+        "description": "AI 에이전트의 설정 파일을 노린 공격과 self-learning AI 워름 등 AI 시스템을 직접 겨냥하는 보안 위협이 증대하고 있습니다.",
+        "category": "security"
       }
     ],
     "category_stats": {
-      "ai_ml": 28,
+      "ai_ml": 26,
       "technology": 15,
-      "economy": 2,
-      "global_news": 0,
+      "economy": 1,
+      "global_news": 5,
       "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
       "security": 2,
-      "startup": 1
+      "startup": 3
     }
   },
   "ko": {
@@ -82,85 +84,81 @@
     "issues": [
       {
         "rank": 1,
-        "title": "LG이노텍, 차세대 AI 반도체 기판(FC-BGA)에 3조 원 대규모 설비 투자 단행",
-        "summary": "LG이노텍이 인공지능(AI) 시대 고성능 반도체 기판 수요 급증에 선제 대응하기 위해 총 3조 원 규모의 대대적인 투자를 발표했습니다. 한국과 베트남을 중심 생산거점으로 삼아 하이엔드 FC-BGA 신공장 구축 및 기존 설비 고도화에 나설 예정입니다.",
-        "category": "technology",
+        "title": "한국은행 지방 이전 논란과 통화정책 및 신인도 우려",
+        "summary": "정부의 한국은행 세종시 등 지방 이전 추진에 대해 신현송 한은 총재와 노조가 대외신인도 훼손 및 금융시장 혼란을 이유로 강하게 반발하고 나섰다. 한은 측은 경제가 엄중한 상황에서 Central Bank의 접근성과 자주성이 침해될 수 있다고 우려를 표명했다.",
+        "category": "economy",
         "importance": "high",
         "sources": [
           {
-            "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
-            "url": "https://www.etnews.com/20261215000414"
+            "title": "한은 세종 이전설에…신현송 총재 \"경제 엄중한 상황, 타당치 않아\"",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUpxdDBLelVkWnA5LVlUOXhOZFNiZ2V4NW9PWnNJS0d5S2o3bGY5ZHhyb3lKREVmVHRzMTBfUGJZQ1oxa3Z2Z0d3SE8xZ1oxWnpCV2dLTF82UjRhck0tWFBSY0FzZjgyMDQzSm15c1lWeDJfUDVGV2p4WXVGSDFaMEZERlN5WUNQZm45VlZR?oc=5"
           },
           {
-            "title": "LG이노텍, 반도체 기판 ‘3조 승부수’ 띄운다…韓·베트남에 생산거점",
-            "url": "https://www.mk.co.kr/news/business/12235208"
+            "title": "한은 노조 “정부 일방적 지방이전 즉각 중단하라”",
+            "url": "https://www.etnews.com/20261216000336"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "공공 SW·ICT 시장 7.3조 원 달성 및 AI 사업 규모 1조 원 돌파",
-        "summary": "정부 및 공공기관의 내년 소프트웨어(SW) 및 ICT 장비 사업 예정액이 7조 원을 돌파한 가운데, AI 관련 구축 사업만 1조 원을 넘어섰습니다. SW 산업계는 창립 20주년을 앞두고 AI 시대 공공 SW 단가 개선과 글로벌 시장 진출 가속화를 선언했습니다.",
-        "category": "technology",
+        "title": "글로벌 테크 기업들의 AI 에이전트 및 서비스 경쟁 심화",
+        "summary": "오픈AI가 챗GPT 기반 AI 에이전트 '닷츠' 팝업을 열고, 딥시크가 재귀적 자기개선(RSI) 기술 개발을 선언하는 등 global AI 기술 주도권 다툼이 치열해지고 있다. 국내에서도 산업 및 보건, 교육 등 전 분야로 AI 에이전트 및 AX 전환이 확산되는 추세다.",
+        "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "몸집키운 공공 SW·ICT 시장 '7.3조 장터'…AI 사업도 1조 돌파",
-            "url": "https://www.etnews.com/20261215000443"
+            "title": "\"새해엔 닷츠와 갓생 살자\"...오픈AI, 성수서 체험 팝업 개소",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218516"
           },
           {
-            "title": "“AI 시대에도 SW 제값 받아야”…KOSW, 창립 20주년 앞두고 재도약 선언",
-            "url": "https://www.etnews.com/20261215000444"
+            "title": "딥시크도 'RSI' 개발 선언...중국 AI 자기개선 경쟁 본격화",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218521"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "AI 에이전트 기술의 대중화와 사이버 보안 리스크 확대",
-        "summary": "오픈AI와 앤트로픽 등이 업무용 에이전트 통합과 자동화 위젯 제작 기능을 공개하며 AI 대중화가 가속화되고 있습니다. 그러나 AI 코딩 에이전트를 노린 악성 웜 공격과 글로벌 사이버 해킹 위험이 증가함에 따라 안랩 등 보안 산업의 중요성이 크게 부각되고 있습니다.",
-        "category": "ai_ml",
-        "importance": "medium",
+        "title": "메모리 반도체 가격 하락 가능성 및 글로벌 주율주행 기술 확산",
+        "summary": "AI 인프라 투자 둔화 우려 속에 범용 D램 및 메모리 반도체 가격의 하락 조짐이 관측되고 있으며, 테슬라의 FSD 기술이 유럽 승인을 앞두며 국내 완성차 및 반도체 업계에 경고등이 켜졌다. 글로벌 시장의 기술 격차와 보호무역 강화에 대한 대응책 마련이 시급한 상황이다.",
+        "category": "technology",
+        "importance": "high",
         "sources": [
           {
-            "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218460"
+            "title": "옴디아 \"D램 가격 2028년부터 하락...공급이 수요 추월\"",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218518"
           },
           {
-            "title": "5000억의 남자…안랩 주식 평가액 1년 만에 4000억 넘게 늘어",
-            "url": "https://www.etnews.com/20261215000407"
-          },
-          {
-            "title": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218480"
+            "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 에이전트 (AI Agent)",
-        "description": "일반 대화, SW 개발, 결제 연동, 문서 처리 등 다양한 업무를 자율적으로 수행하는 AI 에이전트 서비스가 주요 빅테크 및 스타트업의 핵심 경쟁력으로 부상하고 있습니다.",
+        "keyword": "AI 전환(AX)",
+        "description": "제조, 공공, 의료, 지자체 등 다양한 산업 부문에서 인공지능 기술을 도입해 실체적인 업무 효율성을 높이는 산업적 변화 트렌드입니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "FC-BGA 기판 투자",
-        "description": "AI 하이엔드 반도체 시장 성장에 발맞추어 국내 대기업들이 차세대 반도체 기판 설비에 조 단위 투자를 잇달아 단행하고 있습니다.",
+        "keyword": "자율주행 및 FSD",
+        "description": "테슬라의 유럽 FSD 승인 및 무인 트럭 실증 등 자율주행 기술의 상용화가 본격화되며 모빌리티 시장의 긴장감이 고조되고 있습니다.",
         "category": "technology"
       },
       {
-        "keyword": "지방 부동산 부실 PF",
-        "description": "부동산 경기 둔화와 부실 PF 여파로 지방 상업용 및 개발용 토지의 공매 유찰이 이어지는 등 금융권의 자금 회수 불안감이 지속되고 있습니다.",
+        "keyword": "한국은행 지방 이전",
+        "description": "한국은행 본점의 지방 이전을 둘러싸고 통화정책 안정성, 대외신인도, 공공기관 균형발전 간의 갈등이 주요 경제 이슈로 부상했습니다.",
         "category": "economy"
       }
     ],
     "category_stats": {
-      "ai_ml": 22,
+      "ai_ml": 18,
       "technology": 16,
-      "economy": 13,
+      "economy": 16,
       "global_news": 0,
       "korean_news": 0,
-      "security": 3,
-      "startup": 1
+      "security": 0,
+      "startup": 0
     }
   },
   "date": "2026-12-16",
