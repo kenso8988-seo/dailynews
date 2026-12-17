@@ -1,0 +1,90 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "OpenAI GPT-6.3 Astra 출시 및 다방면 실사용 검증 확산",
+        "summary": "OpenAI의 최신 AI 모델인 GPT-6.3 Astra가 출시된 이후 사용자들이 시각적 정밀 작업, 문서 복원, 보안 감시 등 다양한 분야에 적용을 시도하고 있습니다. 탁월한 성능과 동시에 보안 및 프라이버시 침해 위험에 대한 우려도 함께 제기되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+          },
+          {
+            "title": "AI Weekly Issue #548: Can OpenAI's Astra 6.3 do everything? People are trying",
+            "url": "https://aiweekly.co/issues/can-openais-astra-63-do-everything-people-are-trying"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "프랑스 Mistral, 중국 독주에 맞설 오픈웨이트 AI 모델 2종 공개",
+        "summary": "프랑스의 AI 스타트업 미스트랄(Mistral)이 중국 AI 모델의 시장 점유율 확장에 대응하여 고성능 및 비용 효율성을 강조한 소형 오픈웨이트 AI 모델 2종을 공개했습니다. 오픈소스 AI 시장을 둘러싼 기술 주도권 경쟁이 더욱 격화될 전망입니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Mistral takes aim at China’s open AI dominance with two new models",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          },
+          {
+            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+            "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "미국 정부, 대중국 반도체 밀수 방지를 위한 강력 제재 방안 논의",
+        "summary": "미국 규제 당국이 중국으로 밀수되는 수출 통제 대상 칩과 GPU를 원격으로 무력화('brick')하는 소프트웨어 기술 적용을 검토하고 있습니다. 2억 달러 규모의 엔비디아 칩 절도 사건 등 반도체 공급망 안보 이슈가 핵심 과제로 부상했습니다.",
+        "category": "technology",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+            "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+          },
+          {
+            "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+            "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트 및 자율성",
+        "description": "사용자의 의도를 미리 예측하고 자율적으로 작업을 수행하는 AI 에이전트 기술이 확산되며, 이를 내부에서 감사하고 통제하기 위한 연구도 활발해지고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "음성 입력 및 생산성 AI",
+        "description": "Anthropic의 Claude Quick Write 등 다양한 애플리케이션에서 보이스 음성을 직접 텍스트로 변환하고 작업을 보조하는 생산성 AI 기능이 강화되고 있습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "반도체 공급망 국산화",
+        "description": "애플과 마이크론의 85억 달러 규모 미국 내 메모리 반도체 공급 계약 등 핵심 IT 부품의 자국 내 생산 체제 강화 움직임이 지속되고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 25,
+      "technology": 15,
+      "economy": 2,
+      "global_news": 10,
+      "korean_news": 0,
+      "security": 1,
+      "startup": 1
+    }
+  },
+  "date": "2026-12-18",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": true
+  }
+}
