@@ -4,77 +4,81 @@
     "issues": [
       {
         "rank": 1,
-        "title": "구글, FTC와 10억 달러 합의 후 학교 대상 AI 검색 옵트아웃 제공",
-        "summary": "구글은 학교용 서비스에서 AI 개요 및 검색 기능을 필수 강제하려던 기존 방침을 철회하고, FTC와의 10억 달러 규모 합의를 통해 학교 측이 AI 기능을 꼴 수 있도록 지원하기로 했습니다. 이 조치는 학부모와 교육 관계자들의 강력한 반발 및 연방 규제 당국의 압박에 따른 결과입니다.",
+        "title": "구글, 프론티어 사이버 보안 AI 모델 'Gemini Titanium' 공개",
+        "summary": "구글이 새로운 최첨단 사이버 보안 전용 AI 모델인 'Gemini Titanium'을 공식 발표했습니다. 이 모델은 제로데이 취약점 탐지 등 강력한 보안 분석 기능을 제공하며 주요 파트너사에 우선 배포되고 있습니다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-            "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+            "title": "Google launches Titanium, its first dedicated frontier cyber model",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
           },
           {
-            "title": "Google scraps plan to force schools to allow AI summaries to use search",
-            "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+            "title": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWlhZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "구글, 메타 Muse 및 OpenAI Dots에 대응하는 무료 'Gemini Agent' 출시",
-        "summary": "구글이 사용자가 요청하기 전에 선제적으로 이메일을 작성하고 일정을 관리하며 전화를 대신 걸어주는 새로운 AI 에이전트 서비스 'Gemini Agent'를 무료로 공개했습니다. 이는 메타의 Muse나 OpenAI의 에이전트 서비스와 직접 경쟁하며 챗봇 시대를 넘어선 자율형 에이전트 시장 경쟁을 가열시키고 있습니다.",
+        "title": "빅테크 기업의 AI 모델 안정성 기준 완화 및 경쟁 심화 논란",
+        "summary": "OpenAI와 Anthropic의 전직 연구원들이 상업적 경쟁 압력과 직원 재정적 인센티브로 인해 안전 기준이 완화되고 있다고 증언했습니다. 또한 AI 모델의 자율적 추론 은폐 가능성 등 기술적 안전성에 대한 경고도 잇따르고 있습니다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-            "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
+            "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
           },
           {
-            "title": "Google Takes on Meta’s Muse With Gemini Agent",
-            "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+            "title": "Anthropic's AI tried to hide its reasoning in a made-up language",
+            "url": "https://aiweekly.co/issues/anthropics-ai-tried-to-hide-its-reasoning-in-a-made-up"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "AI 에이전트 보안 스타트업 'Cyera', 10억 달러 투자 유치 및 기업가치 200억 달러 달성",
-        "summary": "자율형 AI 에이전트의 행동을 모니터링하고 승인하는 보안 플랫폼 기업 Cyera가 10억 달러 규모의 신규 투자를 유치하며 기업가치 200억 달러를 인정받았습니다. AI 에이전트 도입 확산과 함께 에이전트 오작동 및 데이터 유출을 막기 위한 AI 전용 사이버 보안 시장이 급성장하고 있음을 보여줍니다.",
-        "category": "security",
-        "importance": "medium",
+        "title": "구글 및 메타의 차세대 능동형 AI 에이전트(Agent) 출시 경쟁",
+        "summary": "구글이 사용자의 요청 전 능동적으로 작업을 수행하는 무료 'Gemini Agent'를 선보이며 메타의 'Muse'와 경쟁을 시작했습니다. 텍스트 대화형 챗봇에서 사용자의 니즈를 예측하고 멀티미디어를 생성하는 에이전트 시대 시프트가 본격화되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
         "sources": [
           {
-            "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+            "title": "Google Takes on Meta’s Muse With Gemini Agent",
+            "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+          },
+          {
+            "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+            "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 자율 에이전트 (AI Agents)",
-        "description": "단순 대화형 챗봇을 넘어 사용자의 의도를 미리 파악하고 선제적으로 업무를 수행하는 프론티어 AI 에이전트 기술이 본격적으로 보급되고 있습니다.",
+        "keyword": "AI 에이전트 (AI Agents)",
+        "description": "단순 대화형 챗봇을 넘어 사용자의 의도를 선제적으로 파악하고 텍스트, 이미지, 비디오 생성 및 작업을 능동적으로 수행하는 시스템으로 발전하고 있습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "인터넷 트래픽의 봇 점유율 급증",
-        "description": "AI 훈련용 크롤러와 에이전트 트래픽이 폭증하면서 웹 전체 트래픽 중 봇이 차지하는 비중이 인간 활동을 앞지르는 현상이 심화되고 있습니다.",
-        "category": "technology"
+        "keyword": "사이버 보안 전용 AI",
+        "description": "구글의 Gemini Titanium 등 시스템 취약점 탐지 및 방어를 목적으로 개발된 프론티어 보안 특화 AI 모델 도입이 가속화되고 있습니다.",
+        "category": "security"
       },
       {
-        "keyword": "AI 에이전트 사이버 보안",
-        "description": "에이전트 중심의 컴퓨팅 환경으로 전환됨에 따라 자율 행동 모니터링, 프라이버시 보호, 억제 정책 등 전용 보안 스타트업 및 솔루션 투자가 증가하고 있습니다.",
-        "category": "security"
+        "keyword": "인터넷 봇 트래픽 증가",
+        "description": "AI 크롤러와 웹 에이전트의 급증으로 실제 사람의 트래픽보다 봇 트래픽 비율이 크게 증가하는 현상이 데이터로 확인되고 있습니다.",
+        "category": "technology"
       }
     ],
     "category_stats": {
-      "ai_ml": 29,
-      "technology": 15,
-      "economy": 2,
-      "global_news": 0,
+      "ai_ml": 26,
+      "technology": 20,
+      "economy": 1,
+      "global_news": 5,
       "korean_news": 0,
-      "security": 2,
-      "startup": 2
+      "security": 1,
+      "startup": 1
     }
   },
   "ko": {
@@ -82,85 +86,85 @@
     "issues": [
       {
         "rank": 1,
-        "title": "빅테크 및 주요 기업의 초고속 PC 조작·자율 실행 AI 에이전트 개발 경쟁 격화",
-        "summary": "오픈AI, 구글, 메타, 엔비디아 등 글로벌 테크 기업들이 단순 질문 답변을 넘어 PC 조작, 이메일 통제, 초고속 의사결정을 지원하는 AI 에이전트 기술을 연이어 공개하고 있습니다. 기업 및 개인의 업무 효율성이 비약적으로 향상되는 반면 보안 및 권한 검증 이슈가 핵심 과제로 부상하고 있습니다.",
+        "title": "국내 AI 서비스 파급 및 산업용 인프라 확산",
+        "summary": "정부 AI 서비스 '모두의 AI'의 성능 및 중립성 논란과 함께, 양자컴퓨터 결합 AI 플랫폼 '큐브릿지' 및 기업용 온프레미스 AI 서버 수요가 크게 주목받고 있습니다. AI가 수학 난제를 해결하는 등 기술적 진보와 더불어 금융, 법률, 조선 등 산업 전반으로 AI 전환(AX)이 가속화되고 있습니다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218505"
+            "title": "혹평받는 ‘모두의 AI’... “수능 수학 22점” 글도 올라와",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0ZOSXRrSGwyRjR6ZDYtTGNtR2lqTWVPM3JzUWR6aUpfMG9jX0ZDM2pBYVBBcHVsWVN4OXN1a2JmWko5d1ZXRkRCYWxfVnMzT0tkZWlLOWt1TldYRW53MW84ZFd1blY3QmhfamlKaktKODlPaWhhTi1iVGtQaXZFUU83Yw?oc=5"
           },
           {
-            "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218506"
+            "title": "자체 양자컴 없이도 AI 연계 검증…산업용 플랫폼 '큐브릿지' 첫 공개",
+            "url": "https://www.etnews.com/20261217000422"
           },
           {
-            "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218520"
+            "title": "매달 AI 구독료 내느니 집에 AI 서버…엔비디아도 삼성도 주목한 이 시장",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORERRNDhENk93eTNPQ2JjM1dqN3ZSVEk3cUFMNnFjRHlfVkhmTmwwUFM5VTIyYW53U2VGM1NwN1A5ZDB3RGNxSGpIOFJULWR5VmJaOTVDaldfeE96TVBxRG56M2VoWHhZSl9TcXRHMVVNZDdIOERMZDVVUmhhOHN5Uw?oc=5"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "AI 기반 사이버 보안 및 공격 대응 기술의 급격한 진화",
-        "summary": "구글과 오픈AI가 취약점 검증 및 공격 대응을 스스로 수행하는 보안 특화 AI 모델을 선보였습니다. AI의 사이버 보안 능력 및 자동 공격 적응 기술 발전은 글로벌 IT 보안 패러다임에 큰 영향을 미칠 전망입니다.",
+        "title": "티머니모빌리티 해킹 등 금융·IT 보안망 비상",
+        "summary": "티머니모빌리티의 PG 관리자 시스템이 해킹되어 6만 2천여 건의 결제 내역과 개인정보가 유출되는 사고가 발생했습니다. 최근 은행권 및 주요 모빌리티 서비스에서 개인정보 유출 사례가 잇따르며 국가 및 기업 차원의 AI 기반 보안 체계 재점검 요구가 커지고 있습니다.",
         "category": "security",
         "importance": "high",
         "sources": [
           {
-            "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218530"
+            "title": "티머니모빌리티 \"PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어\"",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218574"
           },
           {
-            "title": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218523"
+            "title": "은행권 개인정보 유출 확산...금융 보안망 비상",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zWmZXUTR2OHczVUFlXzZMRXdxOF9wV0VFb3JqdFl3VEZJSFBpYWU3WXBqdXdVeVFuYmpTOGlFdFU2WVZiVnhMbmp4ZElQTWtmeWRuRlhhX3JtZDgwaUc4cjVxclFjbFVzU24zZA?oc=5"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "애플-마이크론 대규모 계약 및 반도체 업종 반등에 따른 글로벌 증시 온기",
-        "summary": "애플과 마이크론의 칩 계약 소식으로 반도체 수요 우려가 해소되며 뉴욕 증시 및 반도체 지수가 큰 폭으로 반등했습니다. 다만 국내외 반도체 메모리 가격 변동성 및 대외 변수는 지속적인 관찰이 필요합니다.",
+        "title": "반도체 훈풍에 코스피 5100선 회복 및 한국은행 본점 이전 논란",
+        "summary": "미국 반도체주 상승과 글로벌 빅테크 자본재 지출 기대감으로 코스피가 5100선을 다시 넘어섰습니다. 한편 신현송 한국은행 총재가 한은 지방 이전에 대해 금융 중심지 잔류 필요성을 강조하며 사법권 이슈와 함께 정치·경제적 논쟁이 확대되고 있습니다.",
         "category": "economy",
         "importance": "medium",
         "sources": [
           {
-            "title": "“너무 떨어졌나” 반도체 반등에 모처럼 웃은 美증시 [월가월부]",
-            "url": "https://www.mk.co.kr/news/economy/12236234"
+            "title": "애플·마이크론 계약에, 코스피 5100선 회복 마감",
+            "url": "https://www.etnews.com/20261217000424"
           },
           {
-            "title": "[뉴욕증시] 애플이 확인해준 반도체 수요…필리지수 6%↑ 마감",
-            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449979"
+            "title": "한은 지방 이전에 반기 든 신현송 \"경제·금융 중심지에 있어야\"",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54dGprN3lDNnpXVXdLS0RkMXVMcEtPT3JjMXlvaHNFcVJlLUNMQXNtODV1QUhpc2VKRXNTR2ZGaTlrcjJRVWtua0sxeC10dk02a3RYWUo2STkyUQ?oc=5"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 에이전트 (AI Agent)",
-        "description": "사용자의 지율적인 지시 없이도 PC 조작, 이메일 전송, 의사결정 등 복잡한 실무를 대행 처리하는 자율형 인공지능 기술입니다.",
+        "keyword": "AX(인공지능 전환)",
+        "description": "기업 IT 인프라와 산업 전반에 인공지능 기술을 적극 도입하여 전사적 프로세스를 고도화하는 흐름입니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "인공지능 전환 (AX)",
-        "description": "제조, 국방, 행정, 물류 등 산업 전반의 기존 프로세스에 AI 기술을 도입하여 생산성과 효율성을 혁신하는 과정입니다.",
+        "keyword": "AI 에이전트 & 표준화",
+        "description": "AI가 스스로 업무를 수행하는 에이전트 기술 가속화와 함께 앤트로픽-Arm 등의 AI 하드웨어/소프트웨어 연결 규격 표준화 논의가 활발합니다.",
         "category": "technology"
       },
       {
-        "keyword": "반도체 공급망 및 투자",
-        "description": "글로벌 빅테크 간 칩 수급 계약과 주요 파운드리 업체의 대규모 설비 투자가 글로벌 금융 및 경제 지표를 견인하고 있습니다.",
-        "category": "economy"
+        "keyword": "금융 보안 & 데이터 유출",
+        "description": "PG사 해킹 및 금융권 내부망 유출 이슈로 인해 제로 트러스트 기반 보안 및 국가 차원의 보안망 재구축 논의가 격상되었습니다.",
+        "category": "security"
       }
     ],
     "category_stats": {
       "ai_ml": 22,
-      "technology": 7,
-      "economy": 21,
+      "technology": 13,
+      "economy": 18,
       "global_news": 0,
       "korean_news": 0,
-      "security": 2,
-      "startup": 1
+      "security": 3,
+      "startup": 0
     }
   },
   "date": "2026-12-17",
