@@ -4,42 +4,8 @@
     "issues": [
       {
         "rank": 1,
-        "title": "OpenAI GPT-6.3 Astra 출시 및 다방면 실사용 검증 확산",
-        "summary": "OpenAI의 최신 AI 모델인 GPT-6.3 Astra가 출시된 이후 사용자들이 시각적 정밀 작업, 문서 복원, 보안 감시 등 다양한 분야에 적용을 시도하고 있습니다. 탁월한 성능과 동시에 보안 및 프라이버시 침해 위험에 대한 우려도 함께 제기되고 있습니다.",
-        "category": "ai_ml",
-        "importance": "high",
-        "sources": [
-          {
-            "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-          },
-          {
-            "title": "AI Weekly Issue #548: Can OpenAI's Astra 6.3 do everything? People are trying",
-            "url": "https://aiweekly.co/issues/can-openais-astra-63-do-everything-people-are-trying"
-          }
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "프랑스 Mistral, 중국 독주에 맞설 오픈웨이트 AI 모델 2종 공개",
-        "summary": "프랑스의 AI 스타트업 미스트랄(Mistral)이 중국 AI 모델의 시장 점유율 확장에 대응하여 고성능 및 비용 효율성을 강조한 소형 오픈웨이트 AI 모델 2종을 공개했습니다. 오픈소스 AI 시장을 둘러싼 기술 주도권 경쟁이 더욱 격화될 전망입니다.",
-        "category": "ai_ml",
-        "importance": "high",
-        "sources": [
-          {
-            "title": "Mistral takes aim at China’s open AI dominance with two new models",
-            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-          },
-          {
-            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-            "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "미국 정부, 대중국 반도체 밀수 방지를 위한 강력 제재 방안 논의",
-        "summary": "미국 규제 당국이 중국으로 밀수되는 수출 통제 대상 칩과 GPU를 원격으로 무력화('brick')하는 소프트웨어 기술 적용을 검토하고 있습니다. 2억 달러 규모의 엔비디아 칩 절도 사건 등 반도체 공급망 안보 이슈가 핵심 과제로 부상했습니다.",
+        "title": "미국 정부의 AI 반도체 유출 방지 및 중국 제재 강화",
+        "summary": "미국 상무부는 수출 통제 대상인 반도체와 GPU가 밀수될 경우 통신 기술을 통해 해당 칩을 먹통으로 만드는 '벽돌화(brick)' 소프트웨어 탑재를 의무화하는 정책을 추진 중입니다. 최근 밀수 혐의로 2억 달러 규모의 엔비디아 칩이 적발되는 등 대중국 기술 유출 차단 조치가 더욱 강화되고 있습니다.",
         "category": "technology",
         "importance": "high",
         "sources": [
@@ -52,32 +18,148 @@
             "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
           }
         ]
+      },
+      {
+        "rank": 2,
+        "title": "차세대 AI 모델 및 에이전트 기술 경쟁 심화",
+        "summary": "Thinking Machines가 7개월 만에 실시간 AI 모델의 한정 프리뷰를 출시하고 Mistral이 저비용 오픈웨이트 모델을 공개하는 등 글로벌 AI 연구진의 제품 출시가 이어지고 있습니다. 한편 AI 에이전트가 사용자의 요구를 자발적으로 예측하고 코딩 및 연구 생태계에 깊숙이 관여함에 따라 에이전트 통제와 감사(Audit)에 대한 이슈도 함께 부각되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Thinking Machines launches its real-time AI model in limited preview",
+            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+          },
+          {
+            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+            "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "빅테크 기업의 AI 인프라 구축과 전력/환경 갈등",
+        "summary": "Meta가 루이지애나주에 대규모 AI 데이터 센터를 구축하기 위해 7개의 가스 화력 발전소 신설을 추진하면서 전력 확보 문제 및 환경 규제 논란이 발생하고 있습니다. 급격한 AI 수요 증가는 기업들의 클라우드 및 온프레미스 인프라 현대화 요구를 격상시키고 있습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          },
+          {
+            "title": "Modernizing enterprise infrastructure for AI",
+            "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+          }
+        ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 에이전트 및 자율성",
-        "description": "사용자의 의도를 미리 예측하고 자율적으로 작업을 수행하는 AI 에이전트 기술이 확산되며, 이를 내부에서 감사하고 통제하기 위한 연구도 활발해지고 있습니다.",
+        "keyword": "AI 에이전트 및 자율 기술",
+        "description": "실시간 데이터 처리와 자율적 판단을 수행하는 AI 에이전트가 소프트웨어 개발, 생명과학 연구, 헬스케어 등 다양한 영역으로 확산되고 있습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "음성 입력 및 생산성 AI",
-        "description": "Anthropic의 Claude Quick Write 등 다양한 애플리케이션에서 보이스 음성을 직접 텍스트로 변환하고 작업을 보조하는 생산성 AI 기능이 강화되고 있습니다.",
-        "category": "technology"
+        "keyword": "오픈웨이트 LLM",
+        "description": "Mistral 등 주요 AI 기업들이 비용 효율성을 앞세운 오픈웨이트 기술을 공개하며 코딩 및 기업용 AI 적용 문턱을 낮추고 있습니다.",
+        "category": "ai_ml"
       },
       {
-        "keyword": "반도체 공급망 국산화",
-        "description": "애플과 마이크론의 85억 달러 규모 미국 내 메모리 반도체 공급 계약 등 핵심 IT 부품의 자국 내 생산 체제 강화 움직임이 지속되고 있습니다.",
+        "keyword": "반도체 안보 및 공급망 통제",
+        "description": "미국 등 주요국의 글로벌 반도체 유출 통제 및 자국 내 메모리/칩 생산 투자가 가속화되고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 29,
+      "technology": 24,
+      "economy": 0,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 0,
+      "startup": 0
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "한국은행 총재 및 직원, 본점 지방 이전 논의에 강력 반발",
+        "summary": "신현송 한국은행 총재가 본점의 지방 이전설에 대해 경제 및 금융 중심지에 위치해야 한다며 반대 의사를 명확히 밝혔다. 이에 한은 전 직원들 또한 로비 집회 및 연차 투쟁을 통해 지방 이전 시도의 즉각 철회를 요구하며 강력히 반발하고 있다.",
+        "category": "korean_economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "신현송 총재 “한은 본점, 경제·금융 중심지에 있어야” 지방 이전설에 반기",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwMFU1RlR5TnJjSzdab196X0pkbEtfXzJDcGhyRXNsWW5vdWRPN2I3ZXJULTVnTEhUMDhRWVRXWlg5aWdfSWhQSlNUMjljTXI4ZmtYRUFVY180VzJHTkHSAWNBVV95cUxQeHQ3MU5qZmRKLTB6NUNjY3lBRXR3WTN1SlRGTnc4V0pUQTJPalh6NVRkTXNsczduRnFTVHlSVk1CWmd4cGNkZmtlM0VNNjZ1YXhDTmIyRHctSGgtdkowbVpUalE?oc=5"
+          },
+          {
+            "title": "한은 지방이전 반발 확산…전 직원 “즉각 철회하라”",
+            "url": "https://www.etnews.com/20261218000401"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "농기계 대표기업 대동, 유동성 악화로 법원 회생절차 신청",
+        "summary": "'농슬라'로 불리던 국내 대표 농기계 기업 대동이 단기 차입금 만기 집중과 유동성 악화를 극복하지 못하고 법원에 회생절차 개시를 신청했다. 회사는 경영 정상화를 위해 자율구조조정지원(ARS) 프로그램도 함께 요청한 상태다.",
+        "category": "korean_economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "'농슬라' 대동, 회생절차 개시 신청…ARS 적용도 요청",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450359"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "산업 전반 및 로봇 분야로 확산되는 고성능 AI 기술 적용",
+        "summary": "포스텍과 NC AI 등을 중심으로 로봇의 이동경로 및 행동계획 계산 속도를 획기적으로 단축시키는 실용적 AI 기술이 잇달아 개발되고 있다. 기업 및 공공기관도 AI 경영시스템 국제표준 인증을 획득하는 등 AI 기술의 산업 적용이 가속화되고 있다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "로봇 이동경로 짜는 AI, 3분 걸리던 계산 2초로 단축",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94dXBxN0NlX1pwMzVCbEZkT2Racmxld0tFdS1rQ3dOUlJaeXZ2TDNYcm1LcmU5dEdfUE56X3dHMjNMMmkxRm5jRlR1aml6a285Mjc0ag?oc=5"
+          },
+          {
+            "title": "이연수 NC AI 대표 \"검증된 AI 기술, 산업 간 적용 확대\"",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA8MkdBZk1ORHdfQUZnSlRoWGtOaXJmTGxjRkludVVJY092TXBxQjY0Y1laX3RvTXZnNFZhdzhxQmJiaHJ3OUdzVVR0d3JxTTdnZkc0YkNKNjlPQQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "에이전틱 AI",
+        "description": "국산 모델과 개방형 표준을 바탕으로 사용자의 의도를 파악하고 자율적으로 과업을 수행하는 차세대 AI 기술 흐름입니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "암호화폐 보안 위협",
+        "description": "북한 연계 해커 조직의 소행 등으로 올해 전 세계 암호화폐 해킹 피해액이 역대 최대치를 기록하며 보안 대비의 중요성이 커지고 있습니다.",
+        "category": "security"
+      },
+      {
+        "keyword": "기업 구조조정 및 회생",
+        "description": "유동성 위기를 겪는 차입형 기업들의 법정관리 신청과 인수합병, 인적분할 등 대내외 경제 불안에 따른 기업들의 재무구조 재편 움직임입니다.",
         "category": "economy"
       }
     ],
     "category_stats": {
-      "ai_ml": 25,
+      "ai_ml": 18,
       "technology": 15,
-      "economy": 2,
-      "global_news": 10,
+      "economy": 10,
+      "global_news": 0,
       "korean_news": 0,
-      "security": 1,
+      "korean_economy": 14,
+      "korean_tech": 0,
+      "security": 2,
       "startup": 1
     }
   },
@@ -85,6 +167,6 @@
   "analysis_ok": true,
   "fallback_used": {
     "en": false,
-    "ko": true
+    "ko": false
   }
 }
