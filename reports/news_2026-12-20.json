@@ -1,0 +1,170 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "Anthropic의 안전 조치 강화와 차세대 LLM 연구 제한 논란",
+        "summary": "Anthropic이 차세대 Claude Opus 모델의 안전 강화를 위해 특정 LLM 사전 학습 연구를 제한하는 방침을 발표했습니다. 이에 대해 안전을 위한 조치라는 긍정적 평가와 경쟁사 견제를 위한 행위라는 비판이 동시에 제기되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+          },
+          {
+            "title": "Expanding our safeguards on AI research - Anthropic",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "OpenAI ChatGPT 'Skydive' 데스크톱 음성 제어 기능 출시 및 보안 우려",
+        "summary": "OpenAI가 macOS에 이어 Windows 데스크톱 앱에도 ChatGPT Skydive 음성 제어 기능을 확장 적용했습니다. 그러나 주요 플랫폼들의 거부 반응과 함께 데스크톱 에이전트 적용에 따른 보안 위험 우려가 커지고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "ChatGPT’s Skydive voice control is now on Windows",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+          },
+          {
+            "title": "The security nightmare hiding inside OpenAI's Skydive - Axios",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Google의 Gemini 모델 라인업 개편: Gemini Helium 전격 공개",
+        "summary": "구글이 고용량 워크로드를 위한 빠른 AI 모델인 Gemini Helium을 공개하며 불과 한 달 된 Gemini 4 Hydrogen을 대체하기 시작했습니다. 또한 검색 내 AI 개요를 끄고자 하는 사용자 요구와 미성년자 관련 챗봇 소송 등 다양한 이슈가 공존하고 있습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZtMjZS?oc=5"
+          },
+          {
+            "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+            "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 데스크톱 에이전트 보안",
+        "description": "사용자의 PC를 직접 제어하는 AI 에이전트 기술이 본격화되면서 보안 취약점에 대한 우려가 확산되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "AI 데이터센터 환경 영향",
+        "description": "급증하는 AI 연산 수요로 인해 데이터센터 전력 확보 과정에서 발생하는 메탄 가스 배출 등 환경적 부담이 주요 과제로 부상했습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "오픈웨이트 LLM 및 압축 기술",
+        "description": "소형 LLM 기반의 고효율 데이터 압축 및 저비용 오픈웨이트 모델 도입이 기업용 소프트웨어 개발 시장을 주도하고 있습니다.",
+        "category": "ai_ml"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 29,
+      "technology": 16,
+      "economy": 0,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 2,
+      "startup": 0
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "빅테크 및 국내 연구진의 AI 기술 혁신과 양자 보안 및 실용화 경쟁",
+        "summary": "빅테크 및 국내 기업들이 생성형 AI 에이전트, 무인 제어 및 산업별 AX 혁신 기술을 앞다투어 선보이고 있습니다. 이에 발맞추어 AI 해킹 위협에 대비한 양자내성암호 전환 등 보안 체계 강화 움직임도 가속화되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218646"
+          },
+          {
+            "title": "인천시, 인공지능(AI)·인공지능 전환(AX) 기술혁신 협의체 출범",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYUExnd1hQbERqQUtHQ09GVVNxcEp5MFVKMkNfRUEyNWpQSkpHalp5VjBhNDk5bUI5ZWd2N2tZazlQVjVhUmMxYWxJMmdBTG1BRGtnU0hMdXp4TVJhaWhTOGlUV19LQ3BDWWU4ZG1oWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "한미 정상회담 개최 및 2027년 경제정책·금융안정 전망",
+        "summary": "이재명 대통령과 트럼프 미국 대통령의 정상회담을 통해 한미 통상 및 대미 투자, 무역수지 협상이 새로운 국면을 맞이했습니다. 정부와 한국은행은 2027년 경제정책 청사진과 금융안정 점검에 집중하고 있습니다.",
+        "category": "korean_economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "[FN Focus] 2027년 경제정책 청사진은?...성장·금융안정·민생 방점",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZWGl3WHQ5QXk4cnBvbFdQeWp0WUNkTGdDNm9iZmVxWE9OVmFXYV95VVJsdlpYNEpKWGdfU0RPdUo4YlJmc29GVF91UTAyYUloYXgzc1JKV2FoakVyenVaVEZENlNjTFJIVmfSAW5BVV95cUxOZUtKMnFYTjNIa0hlWGVXNHBhb2JCeV9iVDJhNHhZWDMwb09yb2NCM011LU1IeFJXNzJCMFo5WjhjTlM1b2RQUGJlLWY5QkQzUXZhaWdUbm1xdVA5RTRNRFZpaEtnVl9kX2QzUkh4dw?oc=5"
+          },
+          {
+            "title": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450472"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "한국은행 본점 지방 이전설에 대한 반대 및 금융 중심지 논쟁",
+        "summary": "한국은행 총재와 노조가 한은 본점의 지방 이전설에 대해 경제 및 금융 중심지에 위치해야 한다는 입장을 밝히며 강력히 반발했습니다. 이는 국가 금융 시스템의 효율성과 지역 균형 발전 논의 사이에서 뜨거운 이슈가 되고 있습니다.",
+        "category": "economy",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "한은 지방 이전에 반기 든 신현송 \"경제·금융 중심지에 있어야\"",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54dGprN3lDNnpXVXdLS0RkMXVMcEtPT3JjMXlvaHNFcVJlLUNMQXNtODV1QUhpc2VKRXNTR2ZGaTlrcjJRVWtua0sxeC10dk02a3RYWUo2STkyUQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 기술 전환 (AX)",
+        "description": "기업 및 지자체 교육, 영상 제작, 업무 자동화 등 다양한 영역에서 AI 기술을 실무에 도입하는 인공지능 전환이 활발히 추진되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "한미 통상 방정식",
+        "description": "미국과의 무역 적자 해소 및 대미 투자 이행 등 관세 중심에서 무역수지 및 인프라 협상으로 통상 이슈가 고도화되고 있습니다.",
+        "category": "economy"
+      },
+      {
+        "keyword": "양자내성암호 및 보안",
+        "description": "생성형 AI 발전으로 기존 암호 체계 해독 위험이 커지면서 빅테크 기업들이 보안 대책 강화를 가속화하고 있습니다.",
+        "category": "security"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 19,
+      "technology": 15,
+      "economy": 14,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 2,
+      "startup": 0
+    }
+  },
+  "date": "2026-12-20",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
