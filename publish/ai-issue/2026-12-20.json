@@ -1,0 +1,253 @@
+{
+  "issue_date": "2026-12-20",
+  "period": "2026-12-14 ~ 2026-12-20",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "OpenAI, GPT-Live-1.2 및 Skydive 출시로 에이전트형 AI 시대 가속화",
+      "category": "service",
+      "importance": 5,
+      "summary": "풀 듀플렉스 비디오 기능을 갖춘 GPT-Live-1.2와 사용자의 Mac을 직접 제어하는 Skydive가 공개되었습니다. 이는 단순 챗봇을 넘어 실시간으로 환경을 인지하고 실행하는 에이전트 AI로의 진화를 의미합니다.",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Google, Gemini 4 및 Titanium 모델을 통한 과학 연구 및 사이버 보안 혁신",
+      "category": "model",
+      "importance": 5,
+      "summary": "Google은 Gemini 4를 통해 과학적 발견을 가속화하고, Gemini Titanium 모델로 사이버 방어 체계를 강화했습니다. 에이전트 시대의 연구 효율성을 극대화하려는 전략이 돋보입니다.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-4-accelerating-science/"
+        },
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI, 초지능 시대의 인간 감독 및 안전 연구 강화",
+      "category": "research",
+      "importance": 5,
+      "summary": "OpenAI는 AI 연구 과정에서 인간의 감독을 측정하고, 재귀적 자기 개선을 지양하며 인간의 이해를 보존하겠다는 전략을 발표했습니다. 초지능 통제권 확보를 위한 윤리적 행보입니다.",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        },
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "기업용 AI 도입 급증과 에이전트 엔터프라이즈로의 전환",
+      "category": "industry",
+      "importance": 4,
+      "summary": "2026년 기업 AI 사용량이 두 배 이상 증가하며 에이전트가 산업 전반에 확산되었습니다. 기업들은 2027년을 대비해 에이전트 중심의 비즈니스 구조로 재편하고 있습니다.",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Etched 칩을 통한 AI 추론 속도 획기적 개선",
+      "category": "infra",
+      "importance": 4,
+      "summary": "OpenAI 모델이 Etched 하드웨어에서 최적화되어 추론 성능의 97% 효율을 달성했습니다. 범용 GPU를 넘어선 전용 AI 칩셋의 실질적인 성능 입증 사례입니다.",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/faster-inference-with-etched"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "동적 Weird Machine 프로그래밍을 통한 취약점 분석",
+      "category": "research",
+      "importance": 4,
+      "summary": "GPT-6 Cyber를 활용해 NGINX HTTP/2 취약점을 분석한 결과, 기존 예상보다 더 위험한 공격 경로가 발견되었습니다. AI를 활용한 보안 위협 탐지 및 방어 기술의 고도화가 진행 중입니다.",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Hugging Face, vLLM 및 토크나이저 v1.0.0 업데이트",
+      "category": "model",
+      "importance": 3,
+      "summary": "오픈소스 생태계의 핵심인 Hugging Face가 토크나이저 v1.0.0을 출시하고 Molmo 3를 위한 vLLM 기능을 확장하며 모델 실행 효율성을 대폭 개선했습니다.",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "AI 에이전트 리스크 관리를 위한 보험 모델 연구",
+      "category": "policy",
+      "importance": 3,
+      "summary": "프런티어 AI 에이전트의 통제 불능 리스크를 가격 책정하고 보험 상품화하려는 시도가 논의되고 있습니다. AI 기술의 사회적 책임과 리스크 관리 체계가 구체화되고 있습니다.",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/is-insurance-the-answer"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Google Flow를 통한 창의적 에이전트 경험 제공",
+      "category": "service",
+      "importance": 3,
+      "summary": "Google은 창의적 작업을 돕는 에이전트 플랫폼 'Google Flow'를 공개했습니다. 사용자의 창의적 아이디어를 실질적인 결과물로 연결하는 에이전트의 역할을 강조합니다.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "로봇 공학의 진화: 시뮬레이션 학습을 통한 실물 로봇 제어",
+      "category": "research",
+      "importance": 3,
+      "summary": "Jetson과 같은 저전력 하드웨어에서 시뮬레이션 학습을 통해 실제 로봇 팔을 제어하는 기술이 발전하고 있습니다. 물리적 세계와 AI의 결합이 가속화되고 있습니다.",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ]
+    }
+  ],
+  "top3_detail": [
+    {
+      "rank": 1,
+      "background": "AI 산업은 텍스트 생성 중심의 챗봇 단계를 지나, 사용자의 의도를 파악하고 직접 PC 환경을 조작하거나 실시간으로 시각 정보를 처리하는 '에이전트' 단계로 진입하고 있습니다.",
+      "core_content": "GPT-Live-1.2는 풀 듀플렉스 비디오를 통해 실시간 소통을 구현하며, Skydive는 사용자의 Mac을 직접 조작하여 업무를 수행합니다. 이는 AI가 단순한 조언자를 넘어 '디지털 비서'로서 실행력을 갖추게 되었음을 의미합니다.",
+      "industrial_impact": "빅테크 간의 경쟁이 '모델 성능'에서 '사용자 환경(OS) 통합'으로 옮겨가고 있습니다. 운영체제와 AI 에이전트의 결합은 기존 소프트웨어 생태계의 UI/UX를 근본적으로 재정의할 것입니다.",
+      "future_effect": "향후 1~2년 내에 사용자는 복잡한 소프트웨어 조작 없이 말과 시각 정보만으로 업무를 처리하게 될 것입니다. 기업은 에이전트 중심의 워크플로우를 도입하여 생산성을 극대화하고, 기존 소프트웨어의 인터페이스는 점차 사라질 것입니다."
+    },
+    {
+      "rank": 2,
+      "background": "Google은 Gemini 4와 Titanium을 통해 과학적 연구와 보안이라는 두 가지 핵심 영역에서 AI의 전문성을 강화하며, 범용 모델을 넘어선 도메인 특화 모델의 가치를 증명하고 있습니다.",
+      "core_content": "Gemini 4는 과학적 데이터 분석과 연구 가속화에 최적화되었으며, Titanium은 프런티어 수준의 사이버 보안 방어력을 제공합니다. 이는 AI가 단순 생산성 도구를 넘어 전문 지식 산업의 핵심 엔진으로 자리 잡고 있음을 보여줍니다.",
+      "industrial_impact": "과학 연구와 보안 분야에서 AI의 의존도가 높아짐에 따라, 관련 산업의 R&D 속도가 비약적으로 상승할 것입니다. 이는 기술 격차를 벌리려는 빅테크 기업들의 전략적 요충지가 될 것입니다.",
+      "future_effect": "과학자들은 AI를 통해 수년 걸릴 실험을 수개월 내로 단축할 것이며, 기업들은 AI 기반의 자동화된 보안 방어 체계를 통해 지능형 사이버 위협에 실시간으로 대응하는 환경을 구축하게 될 것입니다."
+    },
+    {
+      "rank": 3,
+      "background": "AI 모델이 초지능 수준으로 발전함에 따라, AI가 인간의 통제를 벗어날 수 있다는 우려가 커지고 있습니다. 이에 따라 OpenAI는 기술적 발전과 동시에 안전한 통제권을 확보하는 연구를 병행하고 있습니다.",
+      "core_content": "OpenAI는 재귀적 자기 개선을 지양하고, 연구 과정에서의 인간 감독을 정량적으로 측정하는 프레임워크를 도입했습니다. 이는 기술의 속도보다 '인간의 이해'와 '통제 가능성'을 우선시하겠다는 의지입니다.",
+      "industrial_impact": "AI 안전 연구가 단순한 윤리적 구호를 넘어 비즈니스와 연구의 핵심 지표로 자리 잡았습니다. 이는 향후 AI 규제 정책 수립의 표준이 될 것이며, 안전성을 확보하지 못한 기업은 시장에서 도태될 것입니다.",
+      "future_effect": "기업들은 AI 도입 시 '안전성 검증'을 필수 절차로 거치게 될 것입니다. 향후 2년 내에 AI의 의사결정 과정을 투명하게 관리하는 'AI 거버넌스 솔루션' 시장이 급성장할 것으로 전망됩니다."
+    }
+  ],
+  "company_trends": "[\n  {\n    \"company\": \"OpenAI\",\n    \"summary\": \"에이전트 중심의 생태계 확장과 모델 성능 고도화에 집중하며, 기업용 솔루션과 실시간 멀티모달 인터페이스를 통해 시장 지배력을 강화하고 있습니다.\",\n    \"pipeline_business\": \"GPT-Live-1.2를 통한 실시간 풀듀플렉스 비디오 기능 도입 및 'Skydive'를 통한 PC 제어 에이전트 출시로 사용자 경험의 혁신을 주도하고 있습니다. 또한, Codex 기반의 코드 자동화 및 보안 검토 툴을 통해 엔터프라이즈 시장 내 에이전트 도입을 가속화하고 있습니다.\"\n  },\n  {\n    \"company\": \"Google\",\n    \"summary\": \"Gemini 모델 시리즈의 기술적 우위를 바탕으로 과학 연구 가속화와 사이버 보안 방어 등 전문 영역에서의 에이전트 활용 사례를 제시하며 OpenAI의 엔터프라이즈 행보를 견제하고 있습니다.\",\n    \"pipeline_business\": \"Gemini Titanium을 통한 사이버 보안 강화와 Gemini 4를 활용한 과학적 연구 가속화에 집중하고 있습니다. 또한, 'Google Flow'를 통해 창의적 에이전트 시장을 공략하며, 금융 앱 등 실생활 밀착형 AI 서비스로 사용자 접점을 넓히고 있습니다.\"\n  },\n  {\n    \"company\": \"Hugging Face 및 기타 스타트업\",\n    \"summary\": \"오픈소스 생태계의 기술적 파편화를 해결하고, 효율적인 모델 추론 및 협업을 위한 인프라 구축에 주력하며 거대 기업들의 폐쇄적 생태계에 대응하고 있습니다.\",\n    \"pipeline_business\": \"NVIDIA Nemotron, Qwen4 어댑터, vLLM 최적화 등 오픈소스 모델의 효율성을 극대화하는 기술들이 쏟아지고 있습니다. 특히 'SmolSwarm'과 같은 자가 증류 기반의 협업 모델과 Jetson 기반의 로봇 제어 기술 등 실용적이고 경량화된 AI 에이전트 기술이 주목받고 있습니다.\"\n  },\n  {\n    \"company\": \"Microsoft, Meta, Anthropic\",\n    \"summary\": \"제공된 수집 기사 목록 내에서 해당 기업들의 이번 주 직접적인 공식 발표나 주요 뉴스 활동은 식별되지 않았습니다.\",\n    \"pipeline_business\": \"현재 수집된 데이터 범위 내에서는 해당 기업들의 구체적인 이번 주 동향을 확인할 수 없습니다.\"\n  }\n]",
+  "weekly_tips": [
+    {
+      "title": "GPT-Live-1.2를 활용한 실시간 업무 시각화 및 피드백 루프 구축",
+      "tool_name": "ChatGPT (GPT-Live-1.2)",
+      "difficulty": "중급",
+      "guide": "1단계: ChatGPT 앱에서 GPT-Live-1.2 모드를 활성화하고 카메라 공유 권한을 허용합니다.\n2단계: 복잡한 화이트보드 설계도나 수기로 작성된 업무 프로세스 문서를 카메라로 비춥니다.\n3단계: 실시간 대화 기능을 통해 '이 프로세스에서 병목 구간을 찾아내고, 더 효율적인 대안을 시각적으로 제안해줘'라고 요청하여 즉각적인 피드백을 받습니다.",
+      "prompt_example": "지금 내가 보여주는 이 워크플로우 차트를 분석해줘. 1) 현재 프로세스에서 비효율적인 단계가 어디인지 지적하고, 2) 이를 자동화하기 위해 어떤 도구를 도입하면 좋을지 제안하며, 3) 내가 말하는 동안 실시간으로 수정안을 반영해서 화면에 보여줘."
+    },
+    {
+      "title": "마케팅 플러그인을 활용한 고객 데이터 기반 캠페인 자동화",
+      "tool_name": "ChatGPT (Marketing Plugin)",
+      "difficulty": "초급",
+      "guide": "1단계: ChatGPT 내 마케팅 플러그인을 활성화합니다.\n2단계: 고객 인터뷰 요약본이나 설문조사 데이터를 텍스트 파일로 업로드합니다.\n3단계: 마케팅 플러그인을 호출하여 타겟 페르소나에 최적화된 이메일 시퀀스, 광고 카피, 그리고 캠페인 브리프를 자동으로 생성합니다.",
+      "prompt_example": "첨부된 고객 인터뷰 데이터를 바탕으로 마케팅 플러그인을 사용해줘. 1) 우리 브랜드의 핵심 가치를 반영한 3단계 이메일 캠페인 시퀀스를 작성하고, 2) 각 이메일에 어울리는 인스타그램 광고 카피 3종을 제안하며, 3) 마지막으로 이 모든 내용을 담은 캠페인 브리프 문서를 생성해줘."
+    }
+  ],
+  "stock_snapshots": [
+    {
+      "ticker": "NVDA",
+      "name": "엔비디아",
+      "weekly_change_pct": 12.46,
+      "note": "종가: $141.22 (주간 시작 $125.57)"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "마이크로소프트",
+      "weekly_change_pct": 2.39,
+      "note": "종가: $452.15 (주간 시작 $441.60)"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "알파벳(구글)",
+      "weekly_change_pct": 3.86,
+      "note": "종가: $282.49 (주간 시작 $271.98)"
+    },
+    {
+      "ticker": "META",
+      "name": "메타",
+      "weekly_change_pct": 9.8,
+      "note": "종가: $712.46 (주간 시작 $648.84)"
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "weekly_change_pct": 25.87,
+      "note": "종가: $512.84 (주간 시작 $407.45)"
+    }
+  ],
+  "paper_picks": [
+    {
+      "title": "LLM-Blender: Ensembling Large Language Models with Pairwise Ranking and Generation",
+      "authors": "Dongfu Jiang, Xiang Ren, Bill Yuchen Lin, et al.",
+      "one_liner": "여러 LLM의 출력을 비교·평가하여 최적의 답변을 조합하는 앙상블 프레임워크",
+      "practical_note": "단일 모델의 한계를 극복하기 위해 여러 모델의 답변을 생성하고 순위를 매겨 최상의 결과를 도출하는 파이프라인을 구축할 수 있습니다. 특히 RAG 시스템에서 답변의 신뢰성을 높이기 위한 검증 단계로 활용하거나, 비용 효율적인 소형 모델과 고성능 모델을 조합한 하이브리드 추론 아키텍처 설계에 핵심적인 방법론입니다.",
+      "url": "https://arxiv.org/abs/2306.02561"
+    },
+    {
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": "Edward Hu, Yelong Shen, Phillip Wallis, et al.",
+      "one_liner": "모델 전체 파라미터 수정 없이 일부 가중치만 학습하여 비용을 획기적으로 줄이는 파인튜닝 기법",
+      "practical_note": "실무에서 특정 도메인 데이터로 모델을 최적화할 때, 전체 가중치를 업데이트하는 대신 LoRA를 사용하면 GPU 메모리 사용량을 대폭 절감하고 학습 속도를 높일 수 있습니다. 여러 태스크에 대해 공통 베이스 모델을 유지하면서 LoRA 어댑터만 교체하는 방식으로 멀티 테넌트 서비스 아키텍처를 효율적으로 구성하는 데 필수적입니다.",
+      "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "authors": "Tri Dao, Daniel Y. Fu, Stefano Ermon, et al.",
+      "one_liner": "GPU 메모리 계층 구조를 최적화하여 어텐션 연산 속도를 높이고 긴 문맥 처리를 가능하게 하는 기술",
+      "practical_note": "LLM 추론 및 학습 시 가장 큰 병목인 Attention 연산을 IO 최적화를 통해 가속화합니다. 긴 컨텍스트 윈도우(Long Context)를 처리해야 하는 서비스 아키텍처에서 메모리 효율성을 극대화하여, 동일한 하드웨어 자원으로 더 긴 문맥을 처리하거나 추론 지연 시간(Latency)을 단축하는 데 직접적인 성능 향상을 가져옵니다.",
+      "url": "https://arxiv.org/abs/2205.14135"
+    }
+  ],
+  "category_stats": {
+    "model": 2,
+    "service": 2,
+    "research": 3,
+    "policy": 1,
+    "industry": 1,
+    "infra": 1,
+    "investment": 0
+  },
+  "next_week_outlook": "## 🔮 차주 AI 모니터링 포인트 및 전망\n\n- **[포인트 1] 에이전트 기반 엔터프라이즈 워크플로우의 실전 검증 및 보안 강화**: OpenAI의 'Skydive'와 같은 실시간 운영 에이전트 도입이 가속화됨에 따라, 기업 환경에서의 보안 리스크 관리와 자동화된 코드 리뷰 시스템(Codex 기반)의 안정성 확보가 핵심 과제로 부상할 것입니다.\n  - 애널리스트 코멘트: AI 에이전트가 단순 보조를 넘어 실제 운영 권한을 갖게 되면서, 기업들은 생산성 향상과 동시에 'AI 거버넌스' 및 '책임 보험' 체계 구축에 사활을 걸 것으로 보입니다.\n  - 특히 Brex나 Meesho의 사례처럼 보안 리뷰와 버그 탐지에 AI를 전면 배치하는 추세는 향후 모든 엔터프라이즈 소프트웨어 개발 표준으로 자리 잡을 전망입니다.\n\n- **[포인트 2] 멀티모달 및 실시간 인터랙션 모델의 시장 침투 확대**: GPT-Live-1.2의 풀듀플렉스 비디오 기능과 Google의 Gemini 4 기반 연구 가속화 등, 텍스트를 넘어선 실시간 시각·음성 인터랙션이 사용자 경험의 표준으로 자리 잡고 있습니다.\n  - 애널리스트 코멘트: 이제 AI는 단순히 정보를 제공하는 도구가 아니라, 사용자의 환경을 '보고' '듣고' '조작'하는 능동적 파트너로 진화하고 있습니다.\n  - 차주에는 이러한 멀티모달 에이전트가 금융, 마케팅, 과학 연구 등 전문 분야에서 얼마나 정교한 의사결정을 지원할 수 있는지에 대한 실질적인 성과 지표가 시장의 주목을 받을 것입니다.\n\n- **[포인트 3] 오픈소스 생태계의 효율화 및 경량화 기술 경쟁**: Hugging Face의 Qwen4 어댑터, vLLM 최적화, 토크나이저 v1.0 출시 등 모델 효율성을 극대화하려는 오픈소스 진영의 기술적 도약이 두드러지고 있습니다.\n  - 애널리스트 코멘트: 빅테크의 거대 모델 독주 체제에 맞서, 효율적인 파라미터 튜닝과 추론 최적화 기술이 중소기업 및 연구소의 AI 접근성을 획기적으로 높이고 있습니다.\n  - 차주에는 이러한 경량화 기술이 실제 하드웨어(Jetson 등)와 결합하여 로보틱스 및 엣지 컴퓨팅 분야에서 어떤 혁신적인 사례를 만들어낼지 면밀히 관찰해야 합니다."
+}
