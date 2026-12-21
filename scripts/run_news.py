@@ -16,6 +16,7 @@
 """
 from __future__ import annotations
 
+import json
 import logging
 import sys
 from datetime import datetime
@@ -34,6 +35,25 @@ logging.basicConfig(
     handlers=[logging.StreamHandler(sys.stdout)],
 )
 logger = logging.getLogger("run_news")
+
+
+def _has_fallback(data: dict) -> bool:
+    """fallback_used 값 중 하나라도 True면 True (dict/불리언 모두 대응)."""
+    fallback_used = data.get("fallback_used")
+    if isinstance(fallback_used, dict):
+        return any(bool(v) for v in fallback_used.values())
+    return bool(fallback_used)
+
+
+def _is_healthy_report(data: dict) -> bool:
+    """정상 리포트: analysis_ok가 True이고 폴백 사용 흔적이 없음."""
+    return bool(data.get("analysis_ok")) and not _has_fallback(data)
+
+
+def _existing_report_json_path(date_tag: str) -> Path:
+    from config.settings import REPORTS_DIR, REPORT_FILENAME
+    filename = REPORT_FILENAME.format(date=date_tag).replace(".md", ".json")
+    return Path(REPORTS_DIR) / filename
 
 
 def main() -> None:
@@ -72,6 +92,26 @@ def main() -> None:
     structured["date"]          = date_tag
     structured["analysis_ok"]   = analysis_ok
     structured["fallback_used"] = fallback_used
+
+    # ── 정상 리포트 덮어쓰기 방지 가드 ───────────────────────────────────────
+    # 기존 리포트가 정상(analysis_ok=True, fallback_used에 True 없음)인데
+    # 이번 결과가 불완전(analysis_ok=False 또는 fallback_used에 True 포함)이면 덮어쓰지 않는다.
+    if not _is_healthy_report(structured):
+        existing_json = _existing_report_json_path(date_tag)
+        if existing_json.exists():
+            try:
+                existing = json.loads(existing_json.read_text(encoding="utf-8"))
+            except Exception as exc:
+                logger.warning(f"     → 기존 리포트 JSON 읽기 실패, 덮어쓰기 가드 생략: {existing_json} ({exc})")
+            else:
+                if _is_healthy_report(existing):
+                    logger.warning(
+                        "기존 정상 리포트 보호 — 이번 분석 결과가 불완전하여 저장 건너뜀 "
+                        f"(path={existing_json}, existing analysis_ok={existing.get('analysis_ok')}, "
+                        f"new analysis_ok={analysis_ok}, new fallback_used={fallback_used})"
+                    )
+                    return
+
     filepath = save_report(md_content, structured=structured)
     logger.info(f"     → 저장: {filepath}")
 

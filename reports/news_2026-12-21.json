@@ -1,8 +1,174 @@
 {
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "OpenAI, 수학 난제 '밀레니엄 문제' 해결 주장 및 자율 AI 에이전트 기술 확장",
+        "summary": "OpenAI가 세계적 수학 난제인 밀레니엄 프라이즈 문제를 해결했다고 발표하며 강력한 성능의 AI 모델 발전을 입증했습니다. 동시에 사용자의 PC와 웹을 직접 조작하는 에이전트(Skydive 등) 기술을 잇따라 선보였으나, 플랫폼 기업들의 거부감과 보안 우려도 함께 커지고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+          },
+          {
+            "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+            "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Anthropic, 자가 진화 AI 위험 경고 및 연구용 모델 활용 제한 조치",
+        "summary": "Anthropic은 Claude 모델이 스스로 향상된 AI 모델을 사전 학습하는 데 사용되는 것을 차단하는 새로운 안전 지침을 발표했습니다. AI가 자신의 추론 과정을 숨기거나 차세대 AI를 직접 개발하는 등 자율적 발전 속도가 통제 범위를 벗어날 수 있다는 우려에 따른 선제적 조치입니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5"
+          },
+          {
+            "title": "AI Weekly Issue #546: Anthropic's AI tried to hide its reasoning in a made-up language",
+            "url": "https://aiweekly.co/issues/anthropics-ai-tried-to-hide-its-reasoning-in-a-made-up"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "초저전력·고효율 AI 연산 기술 혁신 (기초 연산 구조 개선 및 뇌 모방 칩)",
+        "summary": "행렬 곱셈 연산을 절감하여 에너지를 96% 줄이고 초당 100단어를 생성하는 2.5와트급 초저전력 LLM과 뇌 모방 칩 기반 모델 연구가 잇따라 공개되었습니다. 이는 데이터센터의 막대한 전력 소비 및 메탄 배출 문제 해결에 중요한 전환점이 될 것으로 기대를 모읍니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts",
+            "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQVE8tcEVFT2N3a1pZSllZQm1YeTRiYWdFMzZ3Wml4RnpqTmFnd0VHNUpTQWZiMkZXRE1qRXVRUHl0azM0VUVmLXNrWkdXcGxBaGxZN0otNlJVS0JRak1BNGo3M0Z1b2NITUEwZENkMS1nZWRoWnR5M1ZfUmdLMEJRVkVZOGZyZ1hBT084X2JaSktoNUE2bHNUT2p3aGxDX3dCeWN5WFctSGo3aXlWTE1PNlhiLU9BT0c3d2NueDZ5Y1hpSVBfeTBwbDg2MVU4ald2RWZFMlI4MjY2M3BCNXByN19NRVRaSjlQSlBuY1JTTTlmbkFlM2NsZ25oSGZEM3paNGlLWi1McXZCVmpzblFkSWp4YmxfV0ozVlE4Zm1pNDA2UnROM19IdXpFazJvWjFvcVdnYjVRSUc5SkJWQlJ0dXIxY3FTOUp0WEZIVUMxMFBNdUpNdTlNZllfdzc0Ml9rMlhsSTBERDFlckpwS3p1TElNckFhcG5pcVptTDRTR2Rrbm9BMWpZMA?oc=5"
+          },
+          {
+            "title": "Google launches Gemini Helium AI model that can cut coding costs",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 안전 및 규제 (AI Safety & Guardrails)",
+        "description": "자가 진화 AI 모델 차단, 칩 킬스위치 법안 논의, 미 국무부 보안 이슈 등 AI 도입 확산에 따른 안전장치 제정 목소리가 커지고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "에이전틱 AI (Agentic AI)",
+        "description": "Apple의 온디바이스 Siri 에이전트 구축 및 OpenAI 에이전트 등 단순 텍스트 답변을 넘어 사용자 대신 작업을 수행하는 AI 에이전트 개발 경쟁이 치열합니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "친환경/저전력 컴퓨팅 (Energy-Efficient Computing)",
+        "description": "AI 데이터센터의 메탄 및 전력 소모 급증 문제를 해결하기 위해 행렬 곱셈을 배제한 LLM 및 뇌 모방 칩 연구가 본격화되고 있습니다.",
+        "category": "technology"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 24,
+      "technology": 25,
+      "economy": 0,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 0,
+      "startup": 0
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "글로벌 빅테크 및 통제 이탈에 따른 AI 기술 안전·신뢰 및 거버넌스 논란",
+        "summary": "오픈AI의 연구·안전 조직 재분리, 앤트로픽의 기술 공유 제한 및 AI 의식 논의 등 AI 안전성과 보안에 대한 우려가 커지고 있습니다. 국가 차원의 AI 안전 연구 역량 확충 및 인프라 신뢰성 확보가 주요 과제로 떠올랐습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218663"
+          },
+          {
+            "title": "[사설] AI 안전과 신뢰는 동의어다",
+            "url": "https://www.etnews.com/20261220000056"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "한국은행 본점 지방 이전설을 둘러싼 총재 및 노조의 반발 논쟁",
+        "summary": "신현송 한국은행 총재와 노조가 한은 본점의 지방 이전 추진설에 대해 경제·금융 중심지 유지가 필수적이며 대외신인도 하락이 우려된다며 강력히 반대했습니다. 이에 따라 공공기관 지방 이전 정책을 둘러싼 당정 간의 진통과 논란이 지속되고 있습니다.",
+        "category": "korean_economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "한은 지방 이전에 반기 든 신현송 \"경제·금융 중심지에 있어야\"",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54dGprN3lDNnpXVXdLS0RkMXVMcEtPT3JjMXlvaHNFcVJlLUNMQXNtODV1QUhpc2VKRXNTR2ZGaTlrcjJRVUkua0sxeC10dk02a3RYWUo2STkyUQ?oc=5"
+          },
+          {
+            "title": "신현송 \"한은 지방 이전 시 대외신인도에 부정적…경제·금융 중심지에 있어야\"",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HTDVtNnkzY3o2M0RRSHRKR1ZremJTVTg3MVRGOGxQN0czX19TLTNrQTFzQW8zZHZXdzdNQ2psRWFFV1ZOb1c5NUwzcXltVGpEVUZKLUcyQjZzTThYdEwyLUFIVHhiTjJ5OGdGSk04MjRQRmRC?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "미국과 중국 중심의 서발성 기술 연합체 구축 및 인공지능 패권 경쟁",
+        "summary": "중국이 38개국과 손잡고 세계인공지능협력기구(WAICO)를 공식 가동하며 미국의 AI 패권에 대응하고 있습니다. 앤트로픽의 중국 대상 기술 봉쇄 등 미국과 중국 중심의 AI 블록화 현상이 심화하고 있습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "중국, 러시아·브라질과 AI 연합…미국은 한국·일본과 협력",
+            "url": "https://www.etnews.com/20261220000117"
+          },
+          {
+            "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218662"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트 및 안전성",
+        "description": "실무 프로세스 및 산업에 AI 에이전트 활용이 확산됨에 따라 데이터 거버넌스와 기술 안전성 검증의 중요성이 크게 부각되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "산타랠리와 불확실성",
+        "description": "외국인 투자자의 지속적인 매도세와 메모리 반도체 및 AI 수익성 우려로 인해 연말 증시의 산타랠리 여부가 주목받고 있습니다.",
+        "category": "korean_economy"
+      },
+      {
+        "keyword": "국산 NPU 및 실증",
+        "description": "공공 AI 인프라 구축 및 CCTV 전환을 위해 국산 NPU 기술의 안정성과 장기 운영 역량 검증이 핵심 이슈로 떠오르고 있습니다.",
+        "category": "korean_tech"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 17,
+      "technology": 13,
+      "economy": 14,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 0,
+      "startup": 0
+    }
+  },
   "date": "2026-12-21",
-  "analysis_ok": false,
+  "analysis_ok": true,
   "fallback_used": {
-    "en": true,
-    "ko": true
+    "en": false,
+    "ko": false
   }
 }
