@@ -1,0 +1,174 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "Anthropic 및 주요 AI 기업들의 AI 모델 자가 학습 제한 및 암호학 제한 조치",
+        "summary": "Anthropic이 새로운 모델 출시와 함께 Claude가 신규 AI 모델의 사전 학습에 활용되는 것을 차단하고 암호학 연구 관련 제한을 강화했습니다. 주요 AI 연구소들이 AI를 이용해 AI를 자체 개선하는 방식에 대한 규제를 시작함에 따라 업계 내 기술 접근권 및 안전성 논쟁이 격화되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+            "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/"
+          },
+          {
+            "title": "Want to Use AI to Build Better AI? Anthropic Clamps Down on LLM Research",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenlqQ09NS2p3Z29aU2I3WFFBMzRzNFgyRDR1cjA5T0xJYld4QzJwbGdNRXduZ1dfdDVvOHJWclZDaGc2Q211WHFmWnFZZDF0czdSWmlfR3U0aUxpbzRJZ01WVzNIVl9BSkZOX0FSUlJsUGc3cEc5d2NuYmZ3cVl6bDltaE9OR042UlZoM2dXVEk3R1BtT2FBVldINm9DbG8?oc=5"
+          },
+          {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "OpenAI 기술 공개 요청 및 AI 검색의 웹 트래픽 감소 공식 인정",
+        "summary": "수학자들이 세계적 수학 문제 해결을 주장하는 OpenAI와 Anthropic에 증명 검증을 촉구하는 가운데, 구글은 AI 검색 기능 도입으로 인해 웹사이트 방문 트래픽이 크게 감소했음을 인정했습니다. 이는 AI 생태계의 신뢰성과 기존 웹 경제 시스템 간의 갈등을 보여줍니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "Mathematicians challenge OpenAI to show its receipts",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+          },
+          {
+            "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+            "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "SpaceX 스페이스십 및 부스터 동시 회수 성공으로 상용화 박차",
+        "summary": "SpaceX가 16번째 시험 비행에서 스타쉽 우주선과 대형 부스터를 동시에 회수하는 데 성공했습니다. 회사 측은 우주선이 본격적인 운용 단계에 진입했으며 본격적인 규모 확장에 들어갈 것이라고 발표했습니다.",
+        "category": "technology",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+            "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+          },
+          {
+            "title": "SpaceX recovered Starship and its booster together for the first time",
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트 (AI Agents)",
+        "description": "사용자를 대신해 코드 작성, 웹 쇼핑, 일정 관리 등의 복잡한 작업을 수행하는 자율형 AI 에이전트 서비스 도입이 전방위로 확대되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "초고효율 LLM 연구",
+        "description": "행렬 곱셈 연산을 절감하여 전력 소비를 96% 줄이고 초소형 전력으로 고속 텍스트를 생성하는 친환경·고효율 AI 모델 개발 연구가 가속화되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "보안 및 리눅스 커널 취약점",
+        "description": "오래된 리눅스 커널의 권한 승격 취약점(Dirty Wrap)과 제로데이 보안 위협 등 고도화되는 사이버 보안 리스크에 대한 대비책 마련이 요구되고 있습니다.",
+        "category": "security"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 27,
+      "technology": 16,
+      "economy": 0,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 3,
+      "startup": 0
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "국내외 산업계 AI 혁신 및 융합 확대",
+        "summary": "AI 기술이 제조, 국방, 행정, 헬스케어 등 다양한 산업 전반으로 급격히 확산되고 있습니다. LG전자와 엔비디아의 피지컬 AI 실증부터 정부 및 지자체의 AI 행정 도입까지 AI 융합을 통한 생산성 향상이 핵심 과제로 떠올랐습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "류재철 LG전자 대표 “제조 현장 데이터로 피지컬 AI 상용화 가속”",
+            "url": "https://www.etnews.com/20261222000487"
+          },
+          {
+            "title": "엔비디아, 휴머노이드 보행·물체 조작 통합 AI 기술 ‘슈퍼소닉’ 공개",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE49dnJBX0xJdWdhTzRXRVU0WnBER21wM1E3blRla3NzekNxLThoRHE2cnpOc1BwZ1NyekJxVWtjNFNtclhfY0lvWkRCeGFvNUNJMjRtYjBybVE1aDlMWmo0RUpTUWxSZUJEdjFLTw?oc=5"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "미국 대중 반도체 규제 심화 및 글로벌 반도체 시장 변동성 확대",
+        "summary": "미국 연방 의회의 대중 반도체 수출 규제 강화 법안 통과와 엔비디아의 신용등급 하향 조치가 맞물려 글로벌 뉴욕증시와 필라델피아 반도체 지수가 급락했습니다. 반면 메모리 반도체 및 장비 호조로 관련 기업들의 성과급 지급과 HBM 방열 기술 경쟁 등 기술 패권 다툼은 이어지고 있습니다.",
+        "category": "economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450911"
+          },
+          {
+            "title": "마이크론, HBM 발열 해결'SiC' 카드 꺼냈다",
+            "url": "https://www.etnews.com/20261220000012"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "민생침해 금융범죄에 대한 범정부 공동대응 강화",
+        "summary": "금융위원회, 공정거래위원회, 국세청, 금융감독원 등 4개 기관이 업무협약(MOU)을 체결하고 민생침해 불법 금융범죄에 공동 대응하기로 했습니다. 이는 고금리·경기 침체 속 소상공인과 서민을 겨냥한 불법 사금융 및 금융사기를 뿌리뽑기 위한 조치입니다.",
+        "category": "economy",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "'경제 검찰 '금융위·공정위·국세청·금감원 4자, 민생침해 범죄 공동대응",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HeW1Hd19fTGRnQmVpR0JFc1lvNUl0ZlhZZlpMUjc0Y09MSDNfa3lza19BVXNYeDBfQUJ2ckNpcGRYZjFhV3NFMlBkM0VEOC1XTzhIeE9tbmZrQQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "피지컬 AI (Physical AI)",
+        "description": "제조 현장의 실체적 데이터와 로봇공학을 결합하여 휴머노이드 등 하드웨어를 직접 제어하는 인공지능 기술 트렌드입니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "HBM 패키징 방열 소재",
+        "description": "고대역폭메모리 적층화에 따른 발열 문제를 해결하기 위해 SiC 등 신소재를 도입하려는 반도체 기술 경쟁이 격화되고 있습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "민생 금융범죄 대응",
+        "description": "불법 사금융 및 금융사기로부터 서민과 취약계층을 보호하기 위해 사법·금융 당국의 4자 공조체계가 구축되었습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 18,
+      "technology": 15,
+      "economy": 16,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 2,
+      "startup": 0
+    }
+  },
+  "date": "2026-12-23",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
