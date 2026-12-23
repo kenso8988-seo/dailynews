@@ -1,0 +1,90 @@
+{
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "국내 AI 기술 및 산업 경쟁력 진단과 에이전트 전환 가속화",
+        "summary": "한국의 인공지능(AI) 국가 경쟁력이 세계 3위 수준으로 평가되었으나 데이터 및 인프라 독자성 확보가 핵심 과제로 떠올랐다. 이와 함께 기업 AI 시장이 멀티·퍼스널 에이전트 중심으로 빠르게 변화하고 연구개발 productivity가 폭발적으로 증가함에 따라 국가 차원의 AI 주권 확보와 협력이 중요해지고 있다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "韓 AI 경쟁력 美·中 이어 3위…'AI 주권' 확보 과제",
+            "url": "https://www.etnews.com/20261223000493"
+          },
+          {
+            "title": "제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것”",
+            "url": "https://www.etnews.com/20261223000481"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "차세대 맞춤형 AI 반도체 및 핵심 소재 국산화 성과",
+        "summary": "빅테크 중심의 자체 맞춤형 AI 가속기 수요가 급증하여 GPU 출하량을 넘어설 것으로 전망되는 가운데 국내에서는 8인치 GaN 전력반도체 에피소재 국산화 및 검증에 성공했다. AI 데이터센터 및 첨단 로봇 산업의 전력 효율화를 지원할 국내 반도체 기술 생태계 확보에 속도가 붙고 있다.",
+        "category": "technology",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218789"
+          },
+          {
+            "title": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
+            "url": "https://www.etnews.com/20261220000088"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "글로벌 금리·물가 경계감과 국내 소비심리 3개월 연속 하락",
+        "summary": "미국 연준의 통화 긴축 경계감 지속과 증시 조정, 반도체 업황 불확실성 영향으로 국내 소비자심리지수가 3개월 연속 하락하며 8개월 만에 최저치를 기록했다. 금리 인상 여파로 취약 자영업자의 이자 부담 및 주택시장 침체 우려가 함께 심화되고 있다.",
+        "category": "economy",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "증시 조정·반도체 불확실성에 소비심리 3개월째 하락…8개월 만에 최저",
+            "url": "https://www.mk.co.kr/news/economy/12241839"
+          },
+          {
+            "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
+            "url": "https://www.mk.co.kr/news/economy/12241817"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트",
+        "description": "단순 질의응답을 넘어 목표 제시만으로 자율 작업을 수행하는 인공지능 에이전트 시스템 도입이 활성화되고 있다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "맞춤형 AI 가속기(NPU)",
+        "description": "빅테크 기업들의 자체 반도체 칩 채택이 크게 늘면서 전통적인 GPU 중심 시장 구도에 변화가 일어나고 있다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "소비자심리지수 위축",
+        "description": "고금리 장기화와 증시 및 부동산 조정 여파로 가계 및 자영업자의 경제 주체 심리가 악화되고 있다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 18,
+      "technology": 15,
+      "economy": 19,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 2,
+      "startup": 3
+    }
+  },
+  "date": "2026-12-24",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": true,
+    "ko": false
+  }
+}
