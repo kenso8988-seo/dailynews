@@ -241,16 +241,40 @@ class GeminiAnalyzer(BaseAnalyzer):
         self.client = genai.Client(api_key=GEMINI_API_KEY)
 
     @staticmethod
-    def _make_config(json_mode: bool) -> "types.GenerateContentConfig":
+    def _uses_thinking_level(model: str) -> bool:
+        """Gemini 3.5+ 모델인지 판별.
+
+        3.5+ 모델은 thinking_budget=0 을 400 INVALID_ARGUMENT 로 거부한다
+        (예: gemini-3.5-flash-lite). 이 모델들은 thinking_level 을 사용해야 한다.
+        """
+        import re
+        m = re.match(r"gemini-(\d+)(?:\.(\d+))?", model or "")
+        if not m:
+            return False
+        major = int(m.group(1))
+        minor = int(m.group(2) or 0)
+        return (major, minor) >= (3, 5)
+
+    @classmethod
+    def _make_config(cls, json_mode: bool, model: str | None = None,
+                     include_thinking: bool = True) -> "types.GenerateContentConfig":
         kwargs: dict = {"max_output_tokens": LLM_MAX_TOKENS, "temperature": 0.3}
         if json_mode:
             kwargs["response_mime_type"] = "application/json"
             # thinking 모델(2.5+)은 reasoning 토큰이 max_output_tokens를 소비해 JSON 잘림 발생.
-            # JSON 구조 출력엔 thinking 불필요 → budget=0 으로 비활성화.
-            try:
-                kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=0)
-            except AttributeError:
-                pass  # SDK 버전이 ThinkingConfig 미지원 시 무시
+            # JSON 구조 출력엔 thinking 불필요 → 최소화.
+            # 단, gemini-3.5+ 모델은 thinking_budget=0 을 400 INVALID_ARGUMENT 로 거부하므로
+            # thinking_level=MINIMAL 을 쓴다.
+            if include_thinking:
+                try:
+                    if cls._uses_thinking_level(model or ""):
+                        kwargs["thinking_config"] = types.ThinkingConfig(
+                            thinking_level=types.ThinkingLevel.MINIMAL
+                        )
+                    else:
+                        kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=0)
+                except AttributeError:
+                    pass  # SDK 버전이 ThinkingConfig/ThinkingLevel 미지원 시 무시
         return types.GenerateContentConfig(**kwargs)
 
     def _call(self, prompt: str, news_count: int, force_full: bool = False) -> str:
@@ -259,13 +283,14 @@ class GeminiAnalyzer(BaseAnalyzer):
         model_name = self._pick_model(
             news_count, GEMINI_MODEL_FULL, GEMINI_MODEL_MINI, GEMINI_MINI_THRESHOLD, force_full=force_full
         )
-        config = self._make_config(json_mode=True)
         # 503/429 과부하 대응: 최대 3회 재시도 (2s / 4s / 8s 백오프)
         models_to_try = [model_name]
         if model_name == "gemini-3.5-flash" and GEMINI_MODEL_FALLBACK:
             models_to_try.append(GEMINI_MODEL_FALLBACK)
 
         for model in models_to_try:
+            config = self._make_config(json_mode=True, model=model)
+            thinking_stripped = False
             for attempt in range(3):
                 try:
                     response = self.client.models.generate_content(
@@ -276,6 +301,13 @@ class GeminiAnalyzer(BaseAnalyzer):
                     return response.text.strip()
                 except Exception as e:
                     err_str = str(e)
+                    # 모델이 thinking 파라미터를 거부(400)하면 thinking 설정 없이 1회 재시도
+                    if (not thinking_stripped and "400" in err_str and "INVALID_ARGUMENT" in err_str
+                            and getattr(config, "thinking_config", None) is not None):
+                        thinking_stripped = True
+                        config = self._make_config(json_mode=True, model=model, include_thinking=False)
+                        gha_warning(f"Gemini {model} thinking 설정 거부(400) — thinking 없이 재시도")
+                        continue
                     if is_model_error(e):
                         if model == models_to_try[-1]:
                             send_llm_failure_alert("gemini", model, e, context="news analyzer")
