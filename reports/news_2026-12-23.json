@@ -4,8 +4,8 @@
     "issues": [
       {
         "rank": 1,
-        "title": "Anthropic 및 주요 AI 기업들의 AI 모델 자가 학습 제한 및 암호학 제한 조치",
-        "summary": "Anthropic이 새로운 모델 출시와 함께 Claude가 신규 AI 모델의 사전 학습에 활용되는 것을 차단하고 암호학 연구 관련 제한을 강화했습니다. 주요 AI 연구소들이 AI를 이용해 AI를 자체 개선하는 방식에 대한 규제를 시작함에 따라 업계 내 기술 접근권 및 안전성 논쟁이 격화되고 있습니다.",
+        "title": "Anthropic, 무단 AI 모델 사전 학습 방지책 및 신규 모델(Opus 5.6/Sonnet 5.6) 발표",
+        "summary": "Anthropic이 자사의 Claude 모델 출력을 타사의 신규 AI 모델 사전 학습에 사용하는 것을 금지하는 등 기술 보호 조치를 강화했습니다. 동시에 암호화 제약 조건 등이 포함된 Opus 5.6 및 Sonnet 5.6 모델을 공개하여 AI 연구 및 안전성 관리의 기준을 새로 정립하고 있습니다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
@@ -14,74 +14,66 @@
             "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/"
           },
           {
-            "title": "Want to Use AI to Build Better AI? Anthropic Clamps Down on LLM Research",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenlqQ09NS2p3Z29aU2I3WFFBMzRzNFgyRDR1cjA5T0xJYld4QzJwbGdNRXduZ1dfdDVvOHJWclZDaGc2Q211WHFmWnFZZDF0czdSWmlfR3U0aUxpbzRJZ01WVzNIVl9BSkZOX0FSUlJsUGc3cEc5d2NuYmZ3cVl6bDltaE9OR042UlZoM2dXVEk3R1BtT2FBVldINm9DbG8?oc=5"
-          },
-          {
             "title": "Anthropic to block Claude from being used to pretrain new AI models",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3wM1SbHI0Wk8xM1BfMnVlcUowRXM?oc=5"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "OpenAI 기술 공개 요청 및 AI 검색의 웹 트래픽 감소 공식 인정",
-        "summary": "수학자들이 세계적 수학 문제 해결을 주장하는 OpenAI와 Anthropic에 증명 검증을 촉구하는 가운데, 구글은 AI 검색 기능 도입으로 인해 웹사이트 방문 트래픽이 크게 감소했음을 인정했습니다. 이는 AI 생태계의 신뢰성과 기존 웹 경제 시스템 간의 갈등을 보여줍니다.",
+        "title": "행렬 곱셈 제거로 전력 소비 96% 절감한 차세대 LLM 등장",
+        "summary": "연구진이 고가의 AI GPU와 행렬 곱셈 연산 대신 단순 산술 연산을 활용하여 전력 효율을 96% 개선한 초저전력 LLM을 개발했습니다. 초당 100단어를 생성하는 데 단 2.5와트만 소비하여 AI 데이터 센터의 전력 및 환경 문제 해결에 기여할 것으로 기대됩니다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "Mathematicians challenge OpenAI to show its receipts",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-          },
-          {
-            "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-            "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+            "title": "Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second",
+            "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQVE8tcEVFT2N3a1pZSllZQm1YeTRiYWdFMzZ3Wml4RnpqTmFnd0VHNUpTQWZiMkZXRE1qRXVRUHl0azM0VUVmLXNrWkdXcGxBaGxZN0otNlJVS0JRak1BNGo3M0Z1b2NITUEwZENkMS1nZWRoWnR5M1ZfUmdLMEJRVkVZOGZyZ1hBT084X2JaSktoNUE2bHNUT2p3aGxDX3dCeWN5WFctSGo3aXlWTE1PNlhiLU9BT0c3d2NueDZ5Y1hpSVBfeTBwbDg2MVU4ald2RWZFMlI4MjY2M3BCNXByN19NRVRaSjlQSlBuY1JTTTlmbkFlM2NsZ25oSGZEM3paNGlLWi1McXZCVmpzblFkSWp4YmxfV0ozVlE4Zm1pNDA2UnROM19IdXpFazJvWjFvcVdnYjVRSUc5SkJWQlJ0dXIxY3FTOUp0WEZIVUMxMFBNdUpNdTlNZllfdzc0Ml9rMlhsSTBERDFlckpwS3p1TElNckFhcG5pcVptTDRTR2Rrbm9BMWpZMA?oc=5"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "SpaceX 스페이스십 및 부스터 동시 회수 성공으로 상용화 박차",
-        "summary": "SpaceX가 16번째 시험 비행에서 스타쉽 우주선과 대형 부스터를 동시에 회수하는 데 성공했습니다. 회사 측은 우주선이 본격적인 운용 단계에 진입했으며 본격적인 규모 확장에 들어갈 것이라고 발표했습니다.",
-        "category": "technology",
-        "importance": "medium",
+        "title": "미국 의회의 대중국 AI 반도체 수출 규제 강화 법안 통과",
+        "summary": "미국 의회가 중국의 첨단 AI 개발 속도를 늦추기 위해 강력한 수출 통제 법안을 통과시켰습니다. 엔비디아 등 주요 반도체 기업 동향과 맞물려 글로벌 AI 반도체 패권 경쟁이 한층 더 격화되고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
         "sources": [
           {
-            "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-            "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+            "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+            "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
           },
           {
-            "title": "SpaceX recovered Starship and its booster together for the first time",
-            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+            "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+            "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 에이전트 (AI Agents)",
-        "description": "사용자를 대신해 코드 작성, 웹 쇼핑, 일정 관리 등의 복잡한 작업을 수행하는 자율형 AI 에이전트 서비스 도입이 전방위로 확대되고 있습니다.",
+        "keyword": "초저전력 LLM",
+        "description": "GPU 기반 행렬 연산을 대체하여 에너지 소비를 극대화하여 줄이는 친환경/고효율 AI 모델 연구가 주목받고 있습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "초고효율 LLM 연구",
-        "description": "행렬 곱셈 연산을 절감하여 전력 소비를 96% 줄이고 초소형 전력으로 고속 텍스트를 생성하는 친환경·고효율 AI 모델 개발 연구가 가속화되고 있습니다.",
+        "keyword": "AI 데이터 무단 활용 방지",
+        "description": "기존 LLM의 출력 데이터를 새로운 모델의 사전 학습 데이터로 무단 사용하는 행위를 차단하는 기술적/정책적 장치가 강화되고 있습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "보안 및 리눅스 커널 취약점",
-        "description": "오래된 리눅스 커널의 권한 승격 취약점(Dirty Wrap)과 제로데이 보안 위협 등 고도화되는 사이버 보안 리스크에 대한 대비책 마련이 요구되고 있습니다.",
-        "category": "security"
+        "keyword": "에이전트 LLM 미세조정",
+        "description": "자율적으로 과업을 수행하는 에이전트형 AI 개발을 위해 모델 특화 및 튜닝 기술이 빠르게 발전하고 있습니다.",
+        "category": "ai_ml"
       }
     ],
     "category_stats": {
-      "ai_ml": 27,
-      "technology": 16,
+      "ai_ml": 25,
+      "technology": 14,
       "economy": 0,
       "global_news": 0,
       "korean_news": 0,
-      "security": 3,
+      "security": 2,
       "startup": 0
     }
   },
@@ -90,48 +82,52 @@
     "issues": [
       {
         "rank": 1,
-        "title": "국내외 산업계 AI 혁신 및 융합 확대",
-        "summary": "AI 기술이 제조, 국방, 행정, 헬스케어 등 다양한 산업 전반으로 급격히 확산되고 있습니다. LG전자와 엔비디아의 피지컬 AI 실증부터 정부 및 지자체의 AI 행정 도입까지 AI 융합을 통한 생산성 향상이 핵심 과제로 떠올랐습니다.",
-        "category": "ai_ml",
+        "title": "삼성전자, 새해 영업이익 목표 580조원 설정하며 사상 최대 실적 도전",
+        "summary": "삼성전자가 메모리 반도체 수요 호조와 글로벌 AI 인프라 투자 확대에 힘입어 새해 영업이익 목표를 580조원 안팎으로 공격적으로 설정했습니다. 이는 올해 예상 실적 대비 약 50% 이상 높은 수치로, 사상 최대 실적 경신에 대한 강력한 자신감을 반영하고 있습니다.",
+        "category": "korean_tech",
         "importance": "high",
         "sources": [
           {
-            "title": "류재철 LG전자 대표 “제조 현장 데이터로 피지컬 AI 상용화 가속”",
-            "url": "https://www.etnews.com/20261222000487"
+            "title": "삼성전자, 내년 영업이익 목표 '580조원'…또 사상 최대 경신 전망",
+            "url": "https://www.etnews.com/20261223000273"
           },
           {
-            "title": "엔비디아, 휴머노이드 보행·물체 조작 통합 AI 기술 ‘슈퍼소닉’ 공개",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE49dnJBX0xJdWdhTzRXRVU0WnBER21wM1E3blRla3NzekNxLThoRHE2cnpOc1BwZ1NyekJxVWtjNFNtclhfY0lvWkRCeGFvNUNJMjRtYjBybVE1aDlMWmo0RUpTUWxSZUJEdjFLTw?oc=5"
+            "title": "[뉴스줌인]삼성전자, 새해 영업이익 목표 580조 배경은...'메모리 장기 공급으로 안정적 수익'",
+            "url": "https://www.etnews.com/20261223000288"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "미국 대중 반도체 규제 심화 및 글로벌 반도체 시장 변동성 확대",
-        "summary": "미국 연방 의회의 대중 반도체 수출 규제 강화 법안 통과와 엔비디아의 신용등급 하향 조치가 맞물려 글로벌 뉴욕증시와 필라델피아 반도체 지수가 급락했습니다. 반면 메모리 반도체 및 장비 호조로 관련 기업들의 성과급 지급과 HBM 방열 기술 경쟁 등 기술 패권 다툼은 이어지고 있습니다.",
-        "category": "economy",
+        "title": "정부 2차 공공기관 지방이전 추진에 금융권 및 지자체 강력 반발",
+        "summary": "정부가 한국은행, 예금보험공사, 서민금융진흥원 등 주요 금융기관과 공제회의 세종 및 전북 등 지방 이전을 확정하면서 금융노조와 공무원연맹의 반발이 거세지고 있습니다. 경남도 등 일부 지자체 역시 이전 배치 결과에 대해 '홀대론'을 제기하며 행정 절차 비협조 등을 예고해 갈등이 심화되는 양상입니다.",
+        "category": "korean_economy",
         "importance": "high",
         "sources": [
           {
-            "title": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락",
-            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450911"
+            "title": "지방 이전에 들끓는 금융권…예보·신복위·새마을금고 ‘반기’",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZSUtabm55d3RabzFBdlA4UzdOR0NJVy0tOWxTWUpRY2x2eHdDSnJxb2w4ZU4yNTVuU0J6ZTlyWG9FMFBBMHZzOGYtcWxqU0tmclpXb2RWTjZiS0pCa0xTNFA3Uk1SV3c1ZWY1Z2F2ONIBc0FVX3lxTE56RmxXMmlPMGhick9KOTlNNmJxcFkwTG9xal90RVNYZDNRRkVDdXZnZW9ELUl6RHZ2eUdwM1Z1c3ZqZW1KNWpUR20wUVA5MEZvVVBRdVpRcWtEOEg5cmVQc1d5R0JoRmh5dXk4TWNacVR5S1k?oc=5"
           },
           {
-            "title": "마이크론, HBM 발열 해결'SiC' 카드 꺼냈다",
-            "url": "https://www.etnews.com/20261220000012"
+            "title": "박완수 지사 “330만 도민 우롱”…공공기관 배치에 경남 반발",
+            "url": "https://www.mk.co.kr/news/society/12241373"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "민생침해 금융범죄에 대한 범정부 공동대응 강화",
-        "summary": "금융위원회, 공정거래위원회, 국세청, 금융감독원 등 4개 기관이 업무협약(MOU)을 체결하고 민생침해 불법 금융범죄에 공동 대응하기로 했습니다. 이는 고금리·경기 침체 속 소상공인과 서민을 겨냥한 불법 사금융 및 금융사기를 뿌리뽑기 위한 조치입니다.",
-        "category": "economy",
-        "importance": "medium",
+        "title": "피지컬 AI 및 휴머노이드 로봇 시장 기술 격돌 및 상용화 가속",
+        "summary": "글로벌 테크 기업들이 화면 속 AI를 넘어 실체 공간에서 작동하는 피지컬 AI 및 휴머노이드 개발에 속도를 내고 있습니다. 해외에서는 피규어 AI가 400대 동시 학습 시설을 공개한 가운데, 국내 아이엘그룹도 가정용 휴머노이드 로봇을 내년 1분기 출시하겠다고 밝히며 시장 선점에 나섰습니다.",
+        "category": "ai_ml",
+        "importance": "high",
         "sources": [
           {
-            "title": "'경제 검찰 '금융위·공정위·국세청·금감원 4자, 민생침해 범죄 공동대응",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HeW1Hd19fTGRnQmVpR0JFc1lvNUl0ZlhZZlpMUjc0Y09MSDNfa3lza19BVXNYeDBfQUJ2ckNpcGRYZjFhV3NFMlBkM0VEOC1XTzhIeE9tbmZrQQ?oc=5"
+            "title": "피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218809"
+          },
+          {
+            "title": "아이엘, 내년 1분기 가정용 휴머노이드 출시…로봇 서비스센터 구축",
+            "url": "https://www.etnews.com/20261223000394"
           }
         ]
       }
@@ -139,30 +135,30 @@
     "trends": [
       {
         "keyword": "피지컬 AI (Physical AI)",
-        "description": "제조 현장의 실체적 데이터와 로봇공학을 결합하여 휴머노이드 등 하드웨어를 직접 제어하는 인공지능 기술 트렌드입니다.",
+        "description": "소프트웨어 기반 AI에서 나아가 로봇, 자율주행, 제조 공장 등 물리적 현장에서 직접 작동하고 제어하는 차세대 인공지능 기술 패러다임입니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "HBM 패키징 방열 소재",
-        "description": "고대역폭메모리 적층화에 따른 발열 문제를 해결하기 위해 SiC 등 신소재를 도입하려는 반도체 기술 경쟁이 격화되고 있습니다.",
-        "category": "technology"
+        "keyword": "공공기관 2차 지방이전",
+        "description": "국가균형발전을 목표로 정부가 주요 금융·공공기관의 지방 이전을 추진함에 따라 금융 노조의 반발과 지역 간 불평등 논란이 확산되고 있습니다.",
+        "category": "korean_economy"
       },
       {
-        "keyword": "민생 금융범죄 대응",
-        "description": "불법 사금융 및 금융사기로부터 서민과 취약계층을 보호하기 위해 사법·금융 당국의 4자 공조체계가 구축되었습니다.",
-        "category": "economy"
+        "keyword": "기기 지문 변조 및 제로트러스트 Security",
+        "description": "AI 에이전트의 우회 접속 이슈와 글로벌 사이버 규제(EU CRA)가 강화되면서, AI의 자율 행위까지 통제하는 보안 전략의 중요성이 커지고 있습니다.",
+        "category": "security"
       }
     ],
     "category_stats": {
-      "ai_ml": 18,
-      "technology": 15,
-      "economy": 16,
+      "ai_ml": 13,
+      "technology": 10,
+      "economy": 1,
       "global_news": 0,
       "korean_news": 0,
-      "korean_economy": 0,
-      "korean_tech": 0,
-      "security": 2,
-      "startup": 0
+      "korean_economy": 18,
+      "korean_tech": 14,
+      "security": 3,
+      "startup": 1
     }
   },
   "date": "2026-12-23",
