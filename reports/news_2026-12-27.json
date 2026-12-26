@@ -1,0 +1,170 @@
+{
+  "en": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "AI 모델의 보안 취약점 발견 및 자동화된 사이버 공격 위험성 고조",
+        "summary": "AI 기술의 발전으로 소프트웨어 취약점 탐지 속도가 기존의 패치 수정 속도를 앞지르면서 취약점 공개 주기가 축소되고 있습니다. 무료 AI 툴을 활용한 해킹 및 북한의 AI 기반 크립토 공격 사례가 보고되는 등 보안 위협이 급증하고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "AI Weekly Issue #550: Google will publish software flaws after 60 days, fixed or not",
+            "url": "https://aiweekly.co/issues/google-will-publish-software-flaws-after-60-days-fixed-or"
+          },
+          {
+            "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+            "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "자율주행 AI 에이전트의 확산과 빅테크 플랫폼의 통제 움직임",
+        "summary": "OpenAI 등 주요 기업의 AI 에이전트가 웹과 PC 환경에서 직접 작업 조작을 시도함에 따라 주요 플랫폼의 반발이 시작되었습니다. Apple, Amazon 등 대형 플랫폼 기업들은 권한 설정 제한 및 차단 조치로 대응하고 있습니다.",
+        "category": "ai_ml",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "AI Weekly Issue #549: OpenAI's agents want in. Apple, Amazon and Chase are shutting the door",
+            "url": "https://aiweekly.co/issues/openais-agents-want-in-apple-amazon-and-chase-are-shutting"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "행렬 곱셈 배제로 전력 소비 96% 절감한 저전력 LLM 개발",
+        "summary": "기존 GPU 기반 모델과 달리 복잡한 행렬 곱셈을 단순 산술 연산으로 대체하는 초효율 거대언어모델(LLM)이 개발되었습니다. 단 2.5와트의 전력으로 초당 100단어를 생성하며 에너지를 96% 절감하여 AI 데이터센터 전력난 해소의 가능성을 보여주었습니다.",
+        "category": "ai_ml",
+        "importance": "medium",
+        "sources": [
+          {
+            "title": "Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second",
+            "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQVE8tcEVFT2N3a1pZSllZQm1YeTRiYWdFMzZ3Wml4RnpqTmFnd0VHNUpTQWZiMkZXRE1qRXVRUHl0azM0VUVmLXNrWkdXcGxBaGxZN0otNlJVS0JRak1BNGo3M3Z1b2NITUEwZENkMS1nZWRoWnR5M1ZfUmdLMEJRVkVZOGZyZ1hBT084X2JaSktoNUE2bHNUT2p3aGxDX3dCeWN5WFctSGo3aXlWTE1PNlhiLU9BT0c3d2NueDZ5Y1hpSVBfeTBwbDg6MVU4ald2RWZFMlI4MjY2M3BCNXByN19NRVRaSjlQSlBuY1JTTTlmbkFlM2NsZ25oSGZEM3paNGlLWi1McXZCVmpzblFkSWp4YmxfV0ozVlE4Zm1pNDA2UnROM19IdXpFazJvWjFvcVdnYjVRSUc5SkJWQlJ0dXIxY3FTOUp0WEZIVUMxMFBNdUpNdTlNZllfdzc0Ml9rMlhsSTBERDFlckpwS3p1TElNckFhcG5pcVptTDRTR2Rrbm9BMWpZMA?oc=5"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "AI 에이전트 (AI Agents)",
+        "description": "단순 응답 작성을 넘어 사용자의 디바이스 및 서비스를 직접 제어하고 업무를 수행하는 AI 에이전트 도입이 전 산업군으로 가속화되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "친환경/저전력 AI 하드웨어",
+        "description": "AI 모델 운영에 필요한 막대한 전력 감소를 위해 알고리즘 연산 구조를 혁신하는 저전력 AI 연구 및 상용화 시도가 활발합니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "AI 페이스 퀴팅 (AI Pace-Quitting)",
+        "description": "AI 개발 속도가 기술 안전성 확보 속도를 뛰어넘는 것에 대한 우려로 연구진들이 자발적으로 이탈하는 현상이 부각되고 있습니다.",
+        "category": "ai_ml"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 27,
+      "technology": 16,
+      "economy": 1,
+      "global_news": 0,
+      "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
+      "security": 1,
+      "startup": 3
+    }
+  },
+  "ko": {
+    "lang": "ko",
+    "issues": [
+      {
+        "rank": 1,
+        "title": "미국 AI 반도체 수출 통제 강화 및 글로벌 AI 공급망 이슈",
+        "summary": "미국의 대중국 반도체 수출 통제 강화 법안으로 인해 미중 간 AI 기술 격차가 확대될 것이라는 전망이 나왔습니다. 한편 슈퍼마이크로의 엔비디아 AI 칩 대중 밀반출 의혹과 엔비디아의 투자 속도 조절론 등 글로벌 AI 인프라 시장 전반에 지정학적·재무적 리스크가 부각되고 있습니다.",
+        "category": "technology",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+            "url": "https://www.etnews.com/20261226000046"
+          },
+          {
+            "title": "“슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할”",
+            "url": "https://www.etnews.com/20261226000047"
+          },
+          {
+            "title": "엔비디아, 올해 AI 생태계에 93조원 투입했다…내년엔 '속도 조절' 전망",
+            "url": "https://www.etnews.com/20261226000045"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "테슬라 '사이버캡' 첫 개인 인도 시작 및 피지컬 AI·자율주행 본격화",
+        "summary": "테슬라가 2인승 자율주행 로보택시인 '사이버캡'의 첫 고객 인도를 시작하며 자율주행 상용화에 박차를 가하고 있습니다. 국내외 산업계 전반에서도 단순 소프트웨어를 넘어 로봇 및 자율주행 기반의 '피지컬 AI' 적용이 빠르게 확대되는 추세를 보입니다.",
+        "category": "technology",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "테슬라, '사이버캡' 첫 개인에 인도 시작",
+            "url": "https://www.etnews.com/20261226000062"
+          },
+          {
+            "title": "[ET시선]피지컬 AI 원년에 부쳐",
+            "url": "https://www.etnews.com/20261224000014"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "북한 해커 그룹의 생성형 AI 활용 사이버 범죄 및 보안 위협 증대",
+        "summary": "북한 해커들이 챗GPT, 제미나이 등 미국 빅테크의 생성형 AI를 활용해 4억 달러 규모의 가상자산을 탈취한 실태가 공개되었습니다. AI 기술이 사이버 공격 도구로 악용됨에 따라 각국 정부 및 기업들의 보안 대책 마련이 시급해졌습니다.",
+        "category": "security",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "北 해커, 제미나이·챗GPT 등 美 AI로 암호화폐 탈취",
+            "url": "https://www.etnews.com/20261226000043"
+          },
+          {
+            "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218889"
+          }
+        ]
+      }
+    ],
+    "trends": [
+      {
+        "keyword": "피지컬 AI",
+        "description": "로봇 공공구매와 산업용 로봇, 자율주행차 등 실체 있는 기기와 결합하는 물리적 AI 기술이 새해 주요 화두로 부상하고 있습니다.",
+        "category": "technology"
+      },
+      {
+        "keyword": "AI 기술 통제 및 법적 인격 논의",
+        "description": "미국의 AI 반도체 대중 수출 규제 강화와 더불어 텍사스주의 AI 권리·소유권 제한 법안 발의 등 기술 통제 및 안전성·법적 인격 규제가 확대되고 있습니다.",
+        "category": "ai_ml"
+      },
+      {
+        "keyword": "금융권 성과 및 포용금융 확대",
+        "description": "국내 주요 금융지주의 성과 중심 조직 개편, 퇴직연금 잔액 증가 및 서민·지역 기반의 보증·포용금융 지원이 활발히 추진되고 있습니다.",
+        "category": "economy"
+      }
+    ],
+    "category_stats": {
+      "ai_ml": 18,
+      "technology": 15,
+      "economy": 14,
+      "global_news": 0,
+      "korean_news": 0,
+      "security": 2,
+      "startup": 0
+    }
+  },
+  "date": "2026-12-27",
+  "analysis_ok": true,
+  "fallback_used": {
+    "en": false,
+    "ko": false
+  }
+}
