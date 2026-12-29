@@ -39,7 +39,7 @@ KO_TECH = {
             "https://rss.etnews.com/Section901.xml",             # 전자신문 IT
             "https://rss.etnews.com/04046.xml",                  # 전자신문 AI/빅데이터
             "https://www.aitimes.com/rss/allArticle.xml",        # AI타임스
-            "https://feeds.feedburner.com/bloter",               # 블로터 (URL 변경)
+            "https://cdn.bloter.net/rss/gns_allArticle.xml",      # 블로터 공식 RSS (구 feedburner 피드는 2021년 기사·404 링크)
             # ZDNet Korea — 404 (제거)
             # ITWorld Korea — 404 (제거)
             # 인공지능신문(aitimes.kr) — 404 (제거)
