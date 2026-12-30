@@ -4,21 +4,21 @@
     "issues": [
       {
         "rank": 1,
-        "title": "NVIDIA, 프론티어 AI 모델 기업으로의 전환 선언",
-        "summary": "NVIDIA의 젠슨 황 CEO가 AI 하드웨어 대여 및 장기 칩 모니터링을 통한 막대한 구독형 수익 창출과 자체 프론티어 모델 개발 계획을 공식화했습니다. 이는 기존 고객사들과의 경쟁 구도를 형성하며 AI 인프라 시장에 큰 지각변동을 예고하고 있습니다.",
+        "title": "엔비디아, 프론티어 AI 모델 진출 및 하드웨어 구독형 비즈니스 전환 선언",
+        "summary": "엔비디아의 젠슨 황 CEO가 단순한 반도체 제조사를 넘어 프론티어 모델 개발사로 거듭나겠다는 구상을 밝혔습니다. AI 하드웨어 대여 및 지속적인 칩 모니터링 서비스를 통해 거대한 반복 매출(Recurring Revenue) 구조를 창출하겠다는 전략입니다. 이는 기존 주요 고객사들과의 직접적인 경쟁을 시사하며 시장에 큰 파장을 일으키고 있습니다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
             "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
-            "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3pCNzI_I"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "AI 모델이 소프트웨어 취약점 탐지 가속화 및 보안 위협 증대",
-        "summary": "AI가 인간보다 빠르게 소프트웨어 결함을 찾아내면서 구글 등 빅테크 기업들이 보안 패치 기한을 단축하고 있습니다. 동시에 AI 기반의 자동화된 해킹 도구와 공격이 증가하면서 2027년 주요 기업들의 보안 위협이 최고조에 달할 것으로 전망됩니다.",
+        "title": "AI 모델이 보안 위협을 자체 발견 및 악용하는 시대 진입",
+        "summary": "AI 도구가 소프트웨어 취약점을 찾아내는 속도가 인간 개발자의 수정 속도를 앞지르면서 사이버 보안 환경이 급변하고 있습니다. 구글은 취약점 패치 여부와 상관없이 60일 후 결함을 공개하도록 방침을 수정하였으며, 무료 AI 툴을 활용한 간편한 해킹 기법이 등장하는 등 전 지구적 사이버 위협이 가중되고 있습니다.",
         "category": "security",
         "importance": "high",
         "sources": [
@@ -28,51 +28,55 @@
           },
           {
             "title": "AI Weekly Issue #547: Point-and-click hacking is here: what free AI tools can and can't do",
-            "url": "https://aiweekly.co/issues/ai-weekly-issue-547-point-and-click-hacking-is-here-what-free-ai-tools-can-and"
+            "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "빅테크 플랫폼의 AI 에이전트 접근 차단 및 통제 강화",
-        "summary": "OpenAI 등 주요 기업의 AI 에이전트들이 웹과 사용자 PC로 영역을 넓히는 가운데, 애플과 아마존 등 대형 플랫폼들이 보안과 프라이버시를 이유로 접근을 차단하고 있습니다. AI 에이전트 생태계 확장을 둘러싼 빅테크 간 주도권 싸움이 치열해지고 있습니다.",
+        "title": "Meta, 자율 에이전트 개발 가속화 속 내부 진통 및 발언 논란",
+        "summary": "메타의 AI 수장 알렉산더 왕이 사석에서 미래 AI가 인간의 노동을 대체하는 사회를 언급한 내용이 공개되며 논란이 불거졌습니다. 메타는 대외적으로 긍정적인 AI 비전을 제시해왔으나, 내부적으로는 급격한 노동 패러다임 변화에 대비하고 있음이 드러났습니다.",
         "category": "ai_ml",
-        "importance": "high",
+        "importance": "medium",
         "sources": [
           {
-            "title": "AI Weekly Issue #549: OpenAI's agents want in. Apple, Amazon and Chase are shutting the door",
-            "url": "https://aiweekly.co/issues/openais-agents-want-in-apple-amazon-and-chase-are-shutting"
+            "title": "Meta’s AI chief called human ‘stupid’ and predicted a post-AI society where humans don’t work",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          },
+          {
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "AI 에이전트",
-        "description": "웹과 로컬 환경에서 자율적으로 작업을 수행하는 AI 에이전트가 급부상하면서 플랫폼 기업들과의 보안 및 접근 통제 갈등이 심화되고 있습니다.",
+        "keyword": "자율 AI 에이전트 (AI Agents)",
+        "description": "사용자의 컴퓨터 조작 및 웹 브라우징을 대신 수행하는 AI 에이전트 기술이 확산되고 있으며, 이에 대응해 보안 및 차단 정책을 강화하는 플랫폼 간 갈등이 가열되고 있습니다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "프론티어 모델 경쟁",
-        "description": "하드웨어 기업인 NVIDIA까지 자체 프론티어 모델 개발과 인프라 임대 사업에 뛰어들며 AI 모델 주도권 경쟁이 하드웨어와 소프트웨어 전반으로 확산되고 있습니다.",
-        "category": "ai_ml"
+        "keyword": "휴머노이드 로봇 (Humanoid Robots)",
+        "description": "엑스펑(XPeng) 등 주요 전기차 및 제조 기업들이 휴머노이드 로보틱스 사업을 차세대 핵심 수익원으로 삼고 투자를 급격히 확대하고 있습니다.",
+        "category": "technology"
       },
       {
-        "keyword": "AI 보안 위협",
-        "description": "AI를 활용한 취약점 발견 및 자동화된 해킹 공격이 급증함에 따라 기업들의 인프라 보안 및 패치 주기에 큰 변화가 일어나고 있습니다.",
+        "keyword": "AI 기반 사이버 보안 위협 (AI Cybersecurity Risks)",
+        "description": "AI를 활용한 취약점 발견 및 해킹 공격의 자동화로 인해 기업의 데이터 보호 및 자산 관리가 금융 시장 전반의 최고 리스크 요소로 부상하고 있습니다.",
         "category": "security"
       }
     ],
     "category_stats": {
-      "ai_ml": 22,
-      "technology": 15,
+      "ai_ml": 25,
+      "technology": 24,
       "economy": 1,
       "global_news": 0,
       "korean_news": 0,
       "korean_economy": 0,
       "korean_tech": 0,
-      "security": 6,
-      "startup": 8
+      "security": 1,
+      "startup": 1
     }
   },
   "ko": {
@@ -80,69 +84,79 @@
     "issues": [
       {
         "rank": 1,
-        "title": "구글 '제미나이 4' 코드 유출…빅테크 최초 AI 기술 탈취 사태 발생",
-        "summary": "구글이 해킹 공격으로 차세대 AI 모델인 '제미나이 4 카본'과 '하이드로젠' 등의 소스코드를 탈취당했다. 주요 AI 개발사의 핵심 모델 코드가 유출된 첫 공개 사례로, AI 기술 보안에 대한 우려가 커지며 미 FBI가 수사에 착수했다.",
+        "title": "정부, 4.6조원 투입해 국가 AI 역량 결집 및 '프론티어 AI' 기업 출범",
+        "summary": "정부가 AI 기술 자립 및 글로벌 경쟁력 확보를 위해 4.6조 원 규모의 출자를 바탕으로 민관 합작 AI 기업 및 프론티어 AI 사업을 추진한다. 대규모 GPU 컴퓨팅 자원 배분과 더불어 국가적 차원의 AI 역량 집결을 도모하고 있다. 독자 모델 개발과 실질적 수익 모델(ROI) 확보가 향후 성공의 핵심 과제로 꼽힌다.",
         "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
-            "url": "https://www.mk.co.kr/news/it/12245656"
+            "title": "AI 기술 자립에 4.6조원 출자···정부, 내년 민관 합작 AI 기업 출범",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYN0lUVkhtREJfaXY1a1NZeUZUcEZsUm5tNnVmSzFuS3JqUnc5T2FJMVhzYXRHdmhsX3lSRS11VjNfWE5xOXNpUXFXTkVhWmhtRHNMLW9RTWJ6Z2JOcFczc3RhcXVIaURNTEE?oc=5"
+          },
+          {
+            "title": "[뉴스줌인] '프론티어AI' 원팀으로 美·中 추격…수요 창출·ROI 확보 관건",
+            "url": "https://www.etnews.com/20261230000312"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "네이버, 물리적 공간과 업무 맥락 이해하는 '피지컬 AI·AX' 투자 확대",
-        "summary": "네이버가 인터넷상의 텍스트와 이미지를 학습하는 수준을 넘어, 실제 현장에서 작동하는 '피지컬 AI'와 기업용 AX(인공지능 전환)를 위한 고품질 데이터 확보에 본격적으로 나섰다. 물리적 공간과 비즈니스 맥락을 이해하는 AI 기술 경쟁력이 가속화될 전망이다.",
-        "category": "startup",
+        "title": "국내 주요 금융그룹, AI 분석 도입 및 국산 AI 반도체 서버 구축",
+        "summary": "BNK금융이 금융지주 최초로 국산 AI 반도체 서버를 도입하고, 우리금융은 내부통제 및 제재 사례 분석에 AI를 적용하는 등 금융권의 AI 인프라 도입이 가속화되고 있다. 이는 금융 서비스 고도화와 함께 자국 기술 생태계 조성 및 리스크 관리에 기여할 전망이다.",
+        "category": "ai_ml",
         "importance": "high",
         "sources": [
           {
-            "title": "텍스트·이미지 넘어 '현장' 공략…네이버, 피지컬 AI·AX 투자 보폭 확대",
-            "url": "https://www.bloter.net/news/articleView.html?idxno=682731"
+            "title": "BNK금융, 금융지주 최초 국산 AI 반도체 서버 도입",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93dzNOOUpUZEVReDh5elF2OFBYZGxzUHNMR0k0VnFnMUtySjhaT2g3R3h2c0tOeFZlTHZKczhBTzhiT3V3TWJiNkluYkpORE5uSDVYdU9HQnRuWTlpaUd0bm16ZHBYa0habDJwRm5UYloxUQ?oc=5"
+          },
+          {
+            "title": "우리금융, 제재 사례까지 AI 분석…142개 내부통제 기준 가동",
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682833"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "재경부·한은·금융위 세종 집적…국가 경제정책 '원팀' 가동",
-        "summary": "재정경제부, 한국은행, 금융위원회 등 핵심 금융정책 5개 기관이 세종시에 집적하여 국가 경제 및 금융 위기 대응 강화에 나선다. 서울은 민간경제와 금융시장의 거점으로 이원화 운영될 예정이다.",
-        "category": "economy",
+        "title": "한국형 저궤도 위성통신망 추진단 발족 및 정책 실행 본격화",
+        "summary": "독자적인 위성통신망 구축을 위한 범부처 추진단이 발족하여 저궤도 위성 개발과 주파수 확보 작업에 속도를 낸다. 단순 정책 검토를 넘어 실제 사업 실행 단계로 진입함에 따라 국내 우주·통신 기술 생태계의 성장이 기대된다.",
+        "category": "technology",
         "importance": "medium",
         "sources": [
           {
-            "title": "금융정책 핵심 5개 기관 세종 집결…국가 경제·금융정책 '원팀' 가동",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJRGtNR2dLNXM1amtSR3QzVm05OXpVaGRaOUdBck10OV9sUlk1TllmSkI4RTFuNGFsOThrcHd1ZUNkejYxOTJfZW9YV2RLZ3JiMThDZE1lc3A?oc=5"
+            "title": "한국형 저궤도위성 추진단 내달 발족…“정책 실행 속도 높여야”",
+            "url": "https://www.etnews.com/20261230000305"
           }
         ]
       }
     ],
     "trends": [
       {
-        "keyword": "피지컬 AI",
-        "description": "텍스트와 이미지를 넘어 물리적 공간과 현장 업무를 직접 수행하는 AI 기술로 네이버 등 국내 기업이 투자를 확대하고 있습니다.",
-        "category": "startup"
-      },
-      {
-        "keyword": "AI 보안 및 기술 유출",
-        "description": "구글의 제미나이 코드 유출 사태를 계기로 빅테크 기업들의 AI 모델 보안과 지적재산권 보호가 핵심 화두로 부상했습니다.",
+        "keyword": "프론티어 AI",
+        "description": "국가 단위의 글로벌 최상위 AI 모델 및 독자 기술 생태계 구축을 목표로 대규모 자본과 자원이 투입되는 대형 AI 프로젝트이다.",
         "category": "ai_ml"
       },
       {
-        "keyword": "금융·경제 정책 기관 세종 이전",
-        "description": "재경부와 한은 등 주요 금융정책 기관의 세종 집적을 통해 국가적 경제 위기 대응 체계가 개편되고 있습니다.",
-        "category": "economy"
+        "keyword": "AI 에이전트 & ROS 보안",
+        "description": "스스로 업무를 수행하는 에이전틱 AI의 확산과 로봇용 소프트웨어(ROS)에 대한 사이버 보안 솔루션 요구가 함께 증가하고 있다.",
+        "category": "security"
+      },
+      {
+        "keyword": "국산 AI 반도체",
+        "description": "금융 및 산업 현장에서 비용 절감과 기술 자립을 위해 국내산 AI 반도체 서버 및 컴퓨팅 인프라를 채택하는 사례가 확대되고 있다.",
+        "category": "technology"
       }
     ],
     "category_stats": {
-      "ai_ml": 8,
+      "ai_ml": 22,
       "technology": 10,
       "economy": 18,
       "global_news": 0,
       "korean_news": 0,
+      "korean_economy": 0,
+      "korean_tech": 0,
       "security": 1,
-      "startup": 3
+      "startup": 0
     }
   },
   "date": "2026-12-30",
